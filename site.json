@@ -1,0 +1,29 @@
+{
+  "name": "UK Money Compass",
+  "initials": "UK",
+  "title": "UK Money Compass — UK money, tax and fintech guides",
+  "tagline": "Straight answers on UK money: banks, fees, tax and the cost of living at home and abroad.",
+  "description": "Independent, source-checked guides to UK personal finance: Wise, Revolut and Monzo fees abroad, income tax bands for 2026/27, savings and dividend allowances, and the cost of living.",
+  "author": "UK Money Compass",
+  "email": "frise4u@gmail.com",
+  "domain": "ukmoneycompass.com",
+  "logo_text": "UK Money Compass",
+  "eyebrow": "Personal finance, checked",
+  "headline": "Money decisions in the UK, made with numbers instead of slogans.",
+  "subheadline": "We read the official fee schedules and tax tables, put them side by side, and show which option is cheaper for your situation.",
+  "footer_note": "Independent guides to UK money. We are not a bank, lender or regulated financial adviser, and nothing here is personal advice.",
+  "disclosure_short": "Some links on this site may earn us a commission. It never changes what you pay, and it never decides what we recommend. See the affiliate disclosure.",
+  "colors": {
+    "accent": "#14342b",
+    "accent_2": "#a9722a",
+    "paper": "#ffffff",
+    "surface": "#f6f4ef",
+    "ink": "#17201c",
+    "muted": "#58625c",
+    "line": "#e2ded4"
+  },
+  "nav_pages": [
+    {"slug": "about", "label": "About"},
+    {"slug": "contact", "label": "Contact"}
+  ]
+}
