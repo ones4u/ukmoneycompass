@@ -25,7 +25,7 @@ Three points people get wrong:
 - **You need it for live television from any source**, not just the BBC — including live channels on YouTube, Netflix, Amazon Prime Video, ITVX, Channel 4 and international channels.
 - **You need it for anything on BBC iPlayer**, live or on demand. That includes downloading programmes to watch later.
 
-The licence is not a subscription you can cancel mid-year for a refund. It runs for twelve months from the date you buy it and covers you for that period.
+The licence runs for twelve months from the date you buy it and covers you for that period. It is not a monthly subscription you can stop and start.
 
 ## What you can watch without a licence
 
