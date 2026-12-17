@@ -51,7 +51,7 @@ Divide the certificate price by the single charge:
 
 Two consequences follow, and both are easy to miss.
 
-**First, the 12-month certificate is not automatically the better buy.** Four three-month certificates cost **£128.20**, which is **£13.70 more** than one annual certificate. So if you know you will need items all year, buy the year. But if you are buying a three-month certificate to cover a short course, the annual one only wins if the need continues past nine months.
+**First, the 12-month certificate is not automatically the better buy.** Four three-month certificates cost **£128.20**, which is **£13.70 more** than one annual certificate. So if you know you will need items all year, buy the year. But if the need is temporary, three-month certificates can be cheaper: the annual one only wins once the need runs past about ten and a half months, because £114.50 ÷ £32.05 = 3.57 quarters.
 
 **Second, the savings scale quickly once you are past the line.** NHSBSA's own table, and the arithmetic behind it:
 
@@ -61,7 +61,7 @@ Two consequences follow, and both are easy to miss.
 | 3 | £356.40 | £114.50 | £241.90 |
 | 4 | £475.20 | £114.50 | £360.70 |
 
-Someone on four regular medicines is paying nearly £5,700 a decade at the single charge. The certificate is the difference between that and £1,145.
+Someone on four regular medicines is paying £475.20 a month, or about £57,000 a decade, at the single charge. The certificate is the difference between that and £1,145 a decade.
 
 ## The HRT certificate at £19.80
 
