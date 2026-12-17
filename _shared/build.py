@@ -236,7 +236,7 @@ def fill(template: str, values: dict) -> str:
     def sub(match):
         return str(values.get(match.group(1), ""))
 
-    return re.sub(r"\{\{\s*([A-Z_]+)\s*\}\}", sub, template)
+    return re.sub(r"\{\{\s*([A-Z0-9_]+)\s*\}\}", sub, template)
 
 
 def nav_html(site, page_slug=""):
@@ -332,6 +332,9 @@ def build():
         "FOOTER_NOTE": site.get("footer_note", ""),
         "NAV": nav_html(site),
         "EXTRA_HEAD": site.get("extra_head", ""),
+        # GA4 measurement ID (G-XXXXXXXXXX), printed on <body data-ga4> so that
+        # consent.js can load gtag only after the reader chooses "Accept all".
+        "GA4_ID": site.get("ga4_id", ""),
     }
 
     # ---- home ----

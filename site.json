@@ -7,6 +7,7 @@
   "author": "UK Money Compass",
   "email": "frise4u@gmail.com",
   "domain": "ukmoneycompass.com",
+  "ga4_id": "G-V4V2RRSQLF",
   "logo_text": "UK Money Compass",
   "eyebrow": "Personal finance, checked",
   "headline": "Money decisions in the UK, made with numbers instead of slogans.",
@@ -23,7 +24,13 @@
     "line": "#e2ded4"
   },
   "nav_pages": [
-    {"slug": "about", "label": "About"},
-    {"slug": "contact", "label": "Contact"}
+    {
+      "slug": "about",
+      "label": "About"
+    },
+    {
+      "slug": "contact",
+      "label": "Contact"
+    }
   ]
 }

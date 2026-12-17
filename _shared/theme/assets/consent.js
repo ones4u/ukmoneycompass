@@ -22,14 +22,42 @@
     } catch (e) {}
   }
 
+  var gaLoaded = false;
+
+  function loadGA4() {
+    var id = document.body && document.body.getAttribute("data-ga4");
+    if (!id || gaLoaded) return;
+    gaLoaded = true;
+
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
+    document.head.appendChild(s);
+
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      window.dataLayer.push(arguments);
+    }
+    window.gtag = window.gtag || gtag;
+    gtag("js", new Date());
+    gtag("config", id, { anonymize_ip: true });
+  }
+
   function loadOptionalScripts() {
-    /* Example, kept disabled until an ad network or analytics account is added:
+    loadGA4();
+
+    /* Advertising can be added here the same way, once a network is chosen:
        var s = document.createElement("script");
        s.async = true;
        s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX";
        s.crossOrigin = "anonymous";
        document.head.appendChild(s);
     */
+  }
+
+  function disableGA4() {
+    var id = document.body && document.body.getAttribute("data-ga4");
+    if (id) window["ga-disable-" + id] = true;
   }
 
   var stored = read();
@@ -56,6 +84,8 @@
     try {
       localStorage.removeItem(KEY);
     } catch (e) {}
+    /* Withdrawing consent stops further measurement with this page view. */
+    disableGA4();
     if (banner) banner.hidden = false;
   };
 })();
