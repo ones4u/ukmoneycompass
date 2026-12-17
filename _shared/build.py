@@ -299,8 +299,9 @@ def build():
 
     # static theme assets
     shutil.copytree(THEME / "assets", DIST / "assets")
+    # Files in static/ (e.g. ads.txt) are published at the site root.
     if (ROOT / "static").exists():
-        shutil.copytree(ROOT / "static", DIST / "static", dirs_exist_ok=True)
+        shutil.copytree(ROOT / "static", DIST, dirs_exist_ok=True)
 
     # per-site colour tokens
     colors = site.get("colors", {})
