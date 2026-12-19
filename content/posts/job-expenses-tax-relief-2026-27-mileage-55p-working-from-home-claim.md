@@ -31,6 +31,8 @@ Who could have claimed: employees **required** to work from home — because the
 
 The relief covered business phone calls and gas and electricity for the work area, not rent or broadband, because those have private use.
 
+It is a permanent change in the law, not a one-year pause: the measure inserted section 360B into ITEPA 2003, and HMRC's manual applies it "from 6 April 2026 onwards". What remains open is only the four back years.
+
 **The employer side is untouched.** Employers can still pay eligible homeworking costs without deducting Income Tax or National Insurance, and HMRC's manual is explicit that the change only removes the deduction for **unreimbursed** household expenses. If your employer pays £6 a week under that exemption, nothing changes for you.
 
 **The deadline that matters:** a claim can be made for a tax year **within 4 years of the end of that tax year**. That makes **5 April 2027** the last date for a 2022 to 2023 claim — the oldest of the four years still open.
