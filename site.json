@@ -33,5 +33,15 @@
       "label": "Contact"
     }
   ],
+  "ebook": {
+    "kicker": "Optional companion ebook",
+    "title": "UK Money, Tax & Benefits Compass 2026/27",
+    "blurb": "The whole 2026/27 tax year in one 208-page guide: income tax, National Insurance, ISAs, pensions, Self Assessment, SDLT, Inheritance Tax, Council Tax, Child Benefit, Universal Credit and NHS costs — checked against HMRC, GOV.UK and DWP sources.",
+    "specs": ["208-page PDF", "EPUB", "124-row CSV cheat sheet"],
+    "price": "$12",
+    "payhip": "https://payhip.com/b/Cy3jt",
+    "gumroad": "https://auto7bahn.gumroad.com/l/uk-money-tax-compass-2026-27",
+    "note": "Our own companion guide, written by the same team as this site. Optional — every article stays free to read."
+  },
   "extra_head": "<meta name=\"google-adsense-account\" content=\"ca-pub-6021628303154540\">\n<script async src=\"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6021628303154540\" crossorigin=\"anonymous\"></script>"
 }

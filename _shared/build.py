@@ -275,6 +275,35 @@ def post_card(post, site):
       </article>"""
 
 
+def ebook_callout(site):
+    """Post-end callout for the site's companion ebook.
+
+    Rendered only when site.json carries an "ebook" object, so sites without
+    a matching book (promptworkhq, maple-aussie-guide, global-calc-hub) never
+    show a card. Payhip is the primary button; Gumroad is the quiet alternative.
+    """
+    book = site.get("ebook")
+    if not book:
+        return ""
+    esc = html.escape
+    specs = "".join(f"<li>{esc(s)}</li>" for s in book.get("specs", []))
+    specs_html = f'\n        <ul class="ebook-specs">{specs}</ul>' if specs else ""
+    price = book.get("price", "")
+    label = book.get("payhip_label") or (f"Buy on Payhip ({price})" if price else "Buy on Payhip")
+    note = book.get("note", "")
+    note_html = f'\n        <p class="ebook-note">{esc(note)}</p>' if note else ""
+    return f"""
+      <aside class="ebook-callout" aria-label="Companion ebook">
+        <p class="ebook-kicker">{esc(book.get('kicker', 'Companion ebook'))}</p>
+        <h2 class="ebook-title">{esc(book['title'])}</h2>
+        <p class="ebook-blurb">{esc(book.get('blurb', ''))}</p>{specs_html}
+        <p class="ebook-actions">
+          <a class="button ebook-buy" href="{esc(book['payhip'], quote=True)}" rel="noopener">{esc(label)}</a>
+          <a class="ebook-alt" href="{esc(book['gumroad'], quote=True)}" rel="noopener">Also on Gumroad</a>
+        </p>{note_html}
+      </aside>"""
+
+
 # --------------------------------------------------------------------------- #
 # Build
 # --------------------------------------------------------------------------- #
@@ -412,6 +441,7 @@ def build():
                 + "".join(f'<li><a href="/blog/{p["slug"]}/">{html.escape(p["title"])}</a></li>' for p in related)
                 + "</ul></aside>"
             )
+        ebook_html = ebook_callout(site)
         content = f"""
     <article class="post">
       <header class="post-head">
@@ -423,7 +453,7 @@ def build():
       <div class="prose">
       {markdown(post['body'])}
       </div>
-      {related_html}
+      {ebook_html}{related_html}
       <p class="disclosure-note">{site.get('disclosure_short','')}</p>
     </article>"""
         write(
