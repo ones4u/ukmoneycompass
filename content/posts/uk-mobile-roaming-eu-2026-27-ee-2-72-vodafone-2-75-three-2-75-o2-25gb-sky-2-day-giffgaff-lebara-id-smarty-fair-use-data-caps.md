@@ -40,35 +40,37 @@ EE's price guide adds that its standard roaming charges, **including the daily E
 
 Buying a pass only helps from a certain trip length. The tables below show the cheapest way to cover 1 to 15 days on each charged network, mixing daily charges and passes (our arithmetic on the published prices).
 
-| Network | Pass | Price | Cheaper than paying daily from |
+| Network | Pass | Price | When the pass is the cheapest option |
 | --- | --- | --- | --- |
-| EE | Weekly EU Roaming Pass | £16.50 | **7 days** (7 × £2.72 = £19.04) |
-| EE | 15-days EU Pass | £30.00 | **12 days** (15 × £2.72 = £40.80; 11 days still costs £29.92 daily) |
-| Vodafone | 8-day European Roaming Pass | £16 | **6 days** (6 × £2.75 = £16.50) |
-| Vodafone | 15-day European Roaming Pass | £21 | **8 days** (8 × £2.75 = £22; the 8-day pass at £16 is cheaper at 8 days, the 15-day pass wins from 9–10 days when it also covers the rest of the trip) |
-| Three | 3-day Go Roam in Europe pass | £5 | **2–3 days** (3 × £2.75 = £8.25) |
-| Three | 7-day Go Roam in Europe pass | £12 | **5–7 days** (7 × £2.75 = £19.25) |
-| Three | 14-day Go Roam in Europe pass | £24 | **9–14 days** (14 × £2.75 = £38.50) |
+| EE | Weekly EU Roaming Pass | £16.50 | From **7 days** (7 × £2.72 = £19.04); a weekly pass plus daily charges covers 8–11 days at £19.22–£27.38 |
+| EE | 15-days EU Pass | £30.00 | From **12 days** (15 × £2.72 = £40.80; at 11 days a weekly pass plus four daily charges costs £27.38) |
+| Vodafone | 8-day European Roaming Pass | £16 | From **6 days** (6 × £2.75 = £16.50); covers 6–8 days at £16 |
+| Vodafone | 15-day European Roaming Pass | £21 | From **10 days** (at 9 days an 8-day pass plus one daily charge costs £18.75; at 10 days that mix costs £21.50) |
+| Three | 3-day Go Roam in Europe pass | £5 | From **2 days** (2 × £2.75 = £5.50); covers up to 3 days |
+| Three | 7-day Go Roam in Europe pass | £12 | At **7 days** (7 × £2.75 = £19.25; two 3-day passes plus a day cost £12.75) |
+| Three | 14-day Go Roam in Europe pass | £24 | At **14 days** (14 × £2.75 = £38.50; two 7-day passes also cost £24) |
 
 ### What a trip actually costs, day by day (our arithmetic)
 
 | Days using your phone abroad | EE (cheapest mix) | Vodafone (cheapest mix) | Three, £2.75-a-day plans (cheapest mix) |
 | --- | --- | --- | --- |
 | 1 | £2.72 | £2.75 | £2.75 |
-| 2 | £5.44 | £5.50 | £5.50 (3-day pass £5 also covers it) |
+| 2 | £5.44 | £5.50 | **£5.00** (3-day pass) |
 | 3 | £8.16 | £8.25 | **£5.00** (3-day pass) |
-| 4 | £10.88 | £11.00 | £7.75 (3-day pass + 1 day) |
-| 5 | £13.60 | £13.75 | £10.50 |
+| 4 | £10.88 | £11.00 | £7.75 |
+| 5 | £13.60 | £13.75 | £10.00 |
 | 6 | £16.32 | **£16.00** (8-day pass) | £10.00 |
 | 7 | **£16.50** (weekly pass) | £16.00 (8-day pass) | **£12.00** (7-day pass) |
 | 8 | £19.22 (weekly pass + 1 day) | £16.00 (8-day pass) | £14.75 |
-| 10 | £24.66 (weekly pass + 3 days) | £21.00 (15-day pass) | £17.00 |
-| 12 | **£30.00** (15-day pass) | £27.00 | £20.00 |
-| 14 | £30.00 (15-day pass) | £32.50 | **£24.00** (14-day pass) |
-| 15 | £30.00 (15-day pass) | **£21.00** (15-day pass) | £25.00 |
-| 21 | £46.32 (15-day pass + 6 days) | £37.50 (15-day pass + 6 days) | £35.00 (14-day pass + 7-day pass) |
+| 9 | £21.94 | £18.75 (8-day pass + 1 day) | £15.00 |
+| 10 | £24.66 (weekly pass + 3 days) | **£21.00** (15-day pass) | £17.00 |
+| 11 | £27.38 (weekly pass + 4 days) | £21.00 (15-day pass) | £19.75 |
+| 12 | **£30.00** (15-day pass) | £21.00 (15-day pass) | £20.00 |
+| 14 | £30.00 (15-day pass) | £21.00 (15-day pass) | **£24.00** (14-day pass) |
+| 15 | £30.00 (15-day pass) | £21.00 (15-day pass) | £25.00 |
+| 21 | £46.32 (15-day pass + 6 days) | £37.00 (15-day pass + 8-day pass) | £35.00 (7 × 3-day passes) |
 
-Two quirks fall out of the arithmetic. On **EE**, a 12-day trip is the point where the £30 15-day pass beats a £16.50 weekly pass plus five daily charges (£30.10). On **Vodafone**, the 15-day pass at £21 beats the 8-day pass from about **9–10 days** — even for a 10-day trip it undercuts the 8-day pass plus two daily charges (£21.50), and it is the cheapest option for a 15-day stay at £21 against £41.25 daily.
+Two quirks fall out of the arithmetic. On **EE**, 12 days is the point where the £30 15-day pass beats a £16.50 weekly pass plus five daily charges (£30.10); at 11 days the weekly pass plus four daily charges is £27.38. On **Vodafone**, the 15-day pass at £21 is the cheapest way to cover anything from **10 to 15 days**: at 9 days an 8-day pass plus one daily charge (£18.75) is still cheaper, and at 10 days the 8-day pass plus two daily charges costs £21.50.
 
 Note that **the 3-day pass on Three covers 72 hours**, not three calendar days, and passes activate on first use. Three's price guide says you can buy more than one pass and they are redeemed in purchase order.
 
@@ -119,7 +121,7 @@ If you are on one of these networks, a week in the EU costs **£0** in roaming c
 ## How to keep the bill down
 
 1. **Check your join date and plan first.** On Three it decides £2 against £2.75 a day; on EE and Vodafone, plans taken out before the 2021 cut-offs still roam free.
-2. **Do the pass maths for your exact trip length.** EE's weekly pass wins from 7 days; Vodafone's 8-day pass from 6; Three's 7-day pass from 5 (vs £2.75 daily) or from 7 days vs £2 daily.
+2. **Do the pass maths for your exact trip length.** EE's weekly pass wins from 7 days and its 15-day pass from 12; Vodafone's 8-day pass from 6 and its 15-day pass from 10; on Three, the 3-day pass (£5) beats £2.75 a day from the second day, and the 7-day pass (£12) is the cheapest option for a 7-day trip (at £2 a day, 7 days cost £14).
 3. **Set a spend cap that covers the charge.** Three warns that if your Spend Cap does not cover the daily charge, you will not be able to roam at all. Sky's £2 activates once you use over 10MB of data in a day or make a call or text to a UK number.
 4. **Use the fair-use cap as a budget.** 5GB on giffgaff goes fast with maps and video; the 10p-per-MB overage works out at £102.40 per GB.
 5. **Watch where the "Europe Zone" ends.** EE's EU zone includes Switzerland, Norway and Iceland but not Turkey or Andorra. O2's Europe Zone includes Switzerland and the Channel Islands (per comparison sites). Always check the destination list for the country you are visiting.
