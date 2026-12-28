@@ -1,6 +1,8 @@
 ---
 title: "Current Account Switch Service in 2026: how the 7-day switch works and which bank switch offers are live"
 description: How the Current Account Switch Service moves your balance, Direct Debits and salary in seven working days, what the Guarantee covers, and the bank switch offers live in December 2026 with their conditions.
+seo_title: "Current Account Switch Service: how the 7-day switch works"
+seo_desc: "How the 7-day switch moves your balance, Direct Debits and salary, what the Guarantee covers, and the bank switch offers live in December 2026."
 slug: current-account-switch-service-2026
 date: 2026-12-17
 tags: banking, switching, current accounts

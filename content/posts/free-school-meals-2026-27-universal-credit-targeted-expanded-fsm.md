@@ -1,6 +1,8 @@
 ---
 title: "Free school meals in 2026/27: every Universal Credit household now qualifies — targeted vs expanded FSM, the £7,400 line, the £505 funding rate and the 4.1 million children expected to claim"
 description: "From the start of the 2026 to 2027 academic year every child in a household receiving Universal Credit is entitled to a free school meal in England under the Children's Wellbeing and Schools Act 2026. Targeted FSM (household earnings of £7,400 or less, or the legacy benefits) still brings pupil premium, the Holiday Activities and Food programme and extended home-to-school travel; expanded FSM is a meal only. Transitional protections ended in July 2026 and eligibility is now rechecked every year. Schools get £505 per eligible pupil in 2026/27, the expansion grant pays £295 per newly eligible pupil for September 2026 to March 2027, and the DfE expects around 4.1 million children to claim. Here are the rules, the NRPF income thresholds, the Scotland comparison and the worth of a free meal in funding terms."
+seo_title: "Free school meals 2026/27: all Universal Credit pupils"
+seo_desc: "From September 2026 every child in a household on Universal Credit gets a free school meal in England: targeted vs expanded FSM and the £505 rate."
 slug: free-school-meals-2026-27-universal-credit-targeted-expanded-fsm
 date: 2026-12-20
 tags: free school meals, FSM, Universal Credit, pupil premium, education, benefits, 2026-27, NRPF, Scotland, school funding

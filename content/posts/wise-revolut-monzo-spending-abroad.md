@@ -1,6 +1,8 @@
 ---
 title: "Wise vs Revolut vs Monzo: what spending abroad actually costs in 2026"
 description: The three app banks most UK travellers carry, compared on the fees they really charge: exchange allowances, weekend surcharges, ATM limits and the rate each one uses.
+seo_title: "Wise vs Revolut vs Monzo: spending abroad costs in 2026"
+seo_desc: "Wise vs Revolut vs Monzo abroad in 2026: exchange allowances, weekend surcharges, ATM limits and the real rate each app bank uses."
 slug: wise-revolut-monzo-spending-abroad
 date: 2026-12-15
 tags: fintech, travel money, comparison

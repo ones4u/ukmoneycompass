@@ -1,6 +1,8 @@
 ---
 title: "Plan 2 vs Plan 5 student loans in 2026/27: the £4,385 gap, a 30- or 40-year term and the 6% interest cap"
 description: The five repayment plans priced out for 2026/27 — thresholds £21,000 to £33,795, 9% and 6% — plus what Plan 2 and Plan 5 actually take from a £30,000, £35,000 and £45,000 salary, why interest does not change the monthly bill, and the three dates in April 2027 that change the maths.
+seo_title: "Student loans 2026/27: Plan 2 vs Plan 5, the £4,385 gap"
+seo_desc: "Plan 2 vs Plan 5 in 2026/27: the £4,385 threshold gap, 30- vs 40-year terms, the 6% interest cap and what each plan takes from £30k, £35k and £45k."
 slug: student-loan-plan-2-vs-plan-5-2026-27
 date: 2026-12-17
 tags: student loans, graduates, tax

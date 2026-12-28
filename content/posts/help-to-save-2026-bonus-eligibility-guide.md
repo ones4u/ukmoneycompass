@@ -1,6 +1,8 @@
 ---
 title: "Help to Save in 2026: 50p for every £1 — £1,200 in bonuses over four years, who qualifies after the April 2025 change, and what changes in 2028"
 description: "Help to Save pays a 50% government bonus on £1 to £50 a month saved over four years — up to £2,400 saved and £1,200 in bonus. Since April 2025 any working Universal Credit claimant with take-home pay of £1 or more in the last assessment period qualifies. Here are the bonus calculations for £10, £25 and £50 a month, how withdrawals affect them, how the account affects Universal Credit, and the 2028 expansion (with the eligibility wording that HMRC's 2026 pages disagree on)."
+seo_title: "Help to Save 2026: 50p per £1, up to £1,200 in bonuses"
+seo_desc: "Help to Save pays a 50% bonus on £1–£50 a month saved — up to £1,200 over four years. Who qualifies after the April 2025 change, with worked sums."
 slug: help-to-save-2026-bonus-eligibility-guide
 date: 2026-12-19
 tags: Help to Save, savings, Universal Credit, HMRC, 2026

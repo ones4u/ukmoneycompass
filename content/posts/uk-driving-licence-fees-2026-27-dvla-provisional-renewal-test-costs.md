@@ -1,6 +1,8 @@
 ---
 title: "UK driving licence fees in 2026/27: £34 for a first provisional, £14 to renew a photocard, £20 for a replacement — and the £119 it costs in fees to get a full car licence"
 description: "DVLA's 2026/27 fee list for Great Britain: a first provisional licence costs £34 online or £43 by post, a first full licence after passing is free (or £17 to change the photo), a lost licence £20, a photo renewal £14 online or £17 by post — and £21.50 at a Post Office. Renewal from age 70 is free every three years. Add the DVSA test fees — £23 for the car theory test and £62 (£75 evenings, weekends and bank holidays) for the practical — and a first full car licence costs £119 in fees on a weekday, or £132 at a weekend. Here is every DVLA and DVSA fee, the over-70 rules and what a licence really costs from scratch."
+seo_title: "UK driving licence fees 2026/27: £34 provisional, £119 total"
+seo_desc: "DVLA licence fees 2026/27: first provisional £34, renewal £14, replacement £20, plus £23 theory and £62 practical — £119 to a full licence."
 slug: uk-driving-licence-fees-2026-27-dvla-provisional-renewal-test-costs
 date: 2026-12-21
 tags: DVLA, driving licence, DVSA, driving test, theory test, provisional licence, fees, over 70, 2026

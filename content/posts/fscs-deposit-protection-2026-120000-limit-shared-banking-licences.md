@@ -1,6 +1,8 @@
 ---
 title: "FSCS deposit protection in 2026: £120,000 per bank, £1.4 million for a house sale — and which banks share one limit"
 description: "Since 1 December 2025 the FSCS deposit limit has been £120,000 per person per banking licence, not £85,000, with £240,000 covered across a joint account and temporary high balances up to £1.4 million for six months. FSCS pays within seven working days. This is what counts towards the limit, the banks that share a licence (HSBC and first direct, Halifax and Bank of Scotland, NatWest and Ulster) and the limits for investments, pensions and insurance."
+seo_title: "FSCS protection 2026: £120,000 per bank, £1.4m house sale"
+seo_desc: "FSCS covers £120,000 per person per bank since 1 Dec 2025, £240,000 joint, up to £1.4m in temporary high balances — and which banks share a licence."
 slug: fscs-deposit-protection-2026-120000-limit-shared-banking-licences
 date: 2026-12-19
 tags: FSCS, savings, deposit protection, banking licences, 2026

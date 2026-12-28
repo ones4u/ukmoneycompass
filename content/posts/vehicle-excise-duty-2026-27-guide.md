@@ -1,6 +1,8 @@
 ---
 title: "Vehicle Excise Duty in 2026/27: £200 a year, the £440 expensive-car supplement and the £5,690 first-year bill on a new high-emission car"
 description: "Cars registered from April 2017 pay a £200 standard rate in 2026/27, plus £440 a year for five years if the list price was over £40,000 (£50,000 for electric). First-year rates run from £10 to £5,690, older cars follow CO2 bands up to £790, and cars from before March 2001 are taxed by engine size. Every 2026/27 rate, the Direct Debit premium and six-year worked examples from DVLA's own tables."
+seo_title: "Vehicle tax 2026/27: £200 a year plus the £440 supplement"
+seo_desc: "Cars from April 2017 pay £200 standard VED in 2026/27 plus £440 for five years over £40,000; first-year rates run from £10 to £5,690."
 slug: vehicle-excise-duty-2026-27-guide
 date: 2026-12-18
 tags: vehicle excise duty, car tax, ved, dvla, motoring costs

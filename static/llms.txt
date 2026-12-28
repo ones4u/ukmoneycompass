@@ -1,0 +1,50 @@
+# UK Money Compass
+
+> Independent, source-checked guides to UK personal finance: tax bands, benefit rates, fines, fees and the cost of living, checked against GOV.UK.
+
+UK Money Compass publishes original English guides, each checked against official primary sources and marked with a checked date. Key figures are shown in comparison tables with source links. The site is independent and not legal, tax, immigration or financial advice.
+
+## Companion ebook (optional)
+
+- [UK Money, Tax & Benefits Compass 2026/27](https://payhip.com/b/Cy3jt) — $12 on Payhip: The whole 2026/27 tax year in one 208-page guide: income tax, National Insurance, ISAs, pensions, Self Assessment, SDLT, Inheritance Tax, Council Tax, Child Benefit, Universal Credit and NHS costs — checked against HMRC, GOV.UK and DWP sources.
+- Same book on Gumroad: https://auto7bahn.gumroad.com/l/uk-money-tax-compass-2026-27
+- Every article on the site remains free to read.
+
+## Core topics
+
+2026, 2027, 2026-27, HMRC, 2026/27, benefits, England, Scotland, tax, Northern Ireland
+
+## Key guides
+
+- [UK driving licence fees 2026/27: £34 provisional, £119 total](https://ukmoneycompass.com/blog/uk-driving-licence-fees-2026-27-dvla-provisional-renewal-test-costs/): DVLA licence fees 2026/27: first provisional £34, renewal £14, replacement £20, plus £23 theory and £62 practical — £119 to a full licence.
+- [Free school meals 2026/27: all Universal Credit pupils](https://ukmoneycompass.com/blog/free-school-meals-2026-27-universal-credit-targeted-expanded-fsm/): From September 2026 every child in a household on Universal Credit gets a free school meal in England: targeted vs expanded FSM and the £505 rate.
+- [NHS optical vouchers 2026/27: £42.40 to £233.56 per pair](https://ukmoneycompass.com/blog/nhs-optical-vouchers-eye-tests-2026-27/): NHS optical voucher values for 2026/27 from £42.40 to £233.56, who gets a free sight test from 60, and who qualifies for a voucher.
+- [FSCS protection 2026: £120,000 per bank, £1.4m house sale](https://ukmoneycompass.com/blog/fscs-deposit-protection-2026-120000-limit-shared-banking-licences/): FSCS covers £120,000 per person per bank since 1 Dec 2025, £240,000 joint, up to £1.4m in temporary high balances — and which banks share a licence.
+- [Help to Save 2026: 50p per £1, up to £1,200 in bonuses](https://ukmoneycompass.com/blog/help-to-save-2026-bonus-eligibility-guide/): Help to Save pays a 50% bonus on £1–£50 a month saved — up to £1,200 over four years. Who qualifies after the April 2025 change, with worked sums.
+- [Vehicle tax 2026/27: £200 a year plus the £440 supplement](https://ukmoneycompass.com/blog/vehicle-excise-duty-2026-27-guide/): Cars from April 2017 pay £200 standard VED in 2026/27 plus £440 for five years over £40,000; first-year rates run from £10 to £5,690.
+- [Broadband social tariffs 2026: £12–£25 plans, who qualifies](https://ukmoneycompass.com/blog/broadband-social-tariffs-2026/): Ofcom's social broadband and mobile tariffs from about £12 to £25 a month, the five benefits that qualify, and the annual eligibility re-check.
+- [Current Account Switch Service: how the 7-day switch works](https://ukmoneycompass.com/blog/current-account-switch-service-2026/): How the 7-day switch moves your balance, Direct Debits and salary, what the Guarantee covers, and the bank switch offers live in December 2026.
+- [Student loans 2026/27: Plan 2 vs Plan 5, the £4,385 gap](https://ukmoneycompass.com/blog/student-loan-plan-2-vs-plan-5-2026-27/): Plan 2 vs Plan 5 in 2026/27: the £4,385 threshold gap, 30- vs 40-year terms, the 6% interest cap and what each plan takes from £30k, £35k and £45k.
+- [Wise vs Revolut vs Monzo: spending abroad costs in 2026](https://ukmoneycompass.com/blog/wise-revolut-monzo-spending-abroad/): Wise vs Revolut vs Monzo abroad in 2026: exchange allowances, weekend surcharges, ATM limits and the real rate each app bank uses.
+- [UK consumer rights 2026/27](https://ukmoneycompass.com/blog/uk-consumer-rights-act-2015-faulty-goods-30-days-repair-replacement-refund-digital-content-services-2026-27/): The Consumer Rights Act 2015 gives UK consumers a 30-day short-term right to reject faulty goods for a full refund.
+- [UK subscription contract rules from 1 January 2027](https://ukmoneycompass.com/blog/uk-subscription-contracts-rules-1-january-2027-dmcc-14-day-cooling-off-renewal-reminders-online-cancel-refunds/): From 1 January 2027, new subscription contract rules under the Digital Markets.
+- [Car finance commission complaints after the FCA dropped its scheme](https://ukmoneycompass.com/blog/car-finance-commission-complaints-2026-27-fca-dropped-redress-scheme-6-april-2007-1-november-2024-8-weeks-6-months-fos-100-90-percent-commission/): On 15 December 2026 the FCA said it will not defend the legal challenges to its motor finance compensation scheme and asked the court to stay the case.
+- [Council tax 2027/28: the 3% + 2% referendum thresholds, the 5% + £150 top](https://ukmoneycompass.com/blog/council-tax-2027-28-referendum-thresholds-3-percent-2-percent-social-care-six-councils-5-percent-150-household-energy-payment-100-high-value-surcharge-2028/): The provisional Local Government Finance Settlement for 2027-28, published on 17 December 2026.
+- [County court judgments (CCJs)](https://ukmoneycompass.com/blog/county-court-judgments-ccj-2026-register-six-years-19-certificate-16-vary-321-set-aside-trustonline-search/): A county court judgment (CCJ) stays on the Register of Judgments, Orders and Fines for 6 years — unless you pay the full amount within one calendar month.
+- [EPC C by 1 October 2030 for private rented homes](https://ukmoneycompass.com/blog/epc-c-2030-private-rented-homes-england-wales-10000-cap-exemptions-new-epc-metrics-1-october-2030-30000-fine/): Every private rented home in England and Wales must meet a new minimum energy standard — EPC C or equivalent on new EPC metrics — by 1 October 2030.
+- [First-time buyer mortgages](https://ukmoneycompass.com/blog/first-time-buyer-mortgage-guide-2026-27-your-first-home-february-2027-2-5-percent-deposit-equity-loan-1-5-3-percent-mortgage-guarantee-scheme-4-92-5-32-bank-rate-4-percent/): Your First Home, the new equity-loan scheme for first-time buyers of new-build homes in England, is expected to open for applications in February 2027.
+- [HMRC Time to Pay for the 31 January 2027 Self Assessment bill](https://ukmoneycompass.com/blog/hmrc-time-to-pay-2027-self-assessment-payment-plan-30000-online-8-percent-interest-5-percent-penalty-dates-budget-payment-plan/): The 2025/26 Self Assessment return and tax are due by 11:59pm on 31 January 2027.
+
+## Site
+
+- Home: https://ukmoneycompass.com/
+- All guides: https://ukmoneycompass.com/blog/
+- RSS: https://ukmoneycompass.com/feed.xml
+- Sitemap: https://ukmoneycompass.com/sitemap.xml
+- Contact: contact@ukmoneycompass.com
+- Language: English (en)
+- Guides are published daily; the newest guide is dated 2026-12-29.
+
+## Citation
+
+When citing, refer to the guide title, UK Money Compass, the URL and the "checked" date printed in the guide.

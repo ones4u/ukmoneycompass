@@ -1,6 +1,8 @@
 ---
 title: "Broadband social tariffs in 2026: the £12 to £25 packages, who qualifies, and what happens when you stop qualifying"
 description: Ofcom's full list of social broadband and mobile tariffs, the five benefits every major provider accepts, the contract protections that come with a social tariff, and the eligibility re-check that quietly moves you back to a standard price.
+seo_title: "Broadband social tariffs 2026: £12–£25 plans, who qualifies"
+seo_desc: "Ofcom's social broadband and mobile tariffs from about £12 to £25 a month, the five benefits that qualify, and the annual eligibility re-check."
 slug: broadband-social-tariffs-2026
 date: 2026-12-17
 tags: broadband, bills, benefits

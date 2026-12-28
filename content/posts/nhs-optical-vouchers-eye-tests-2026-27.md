@@ -1,6 +1,8 @@
 ---
 title: "NHS optical vouchers in 2026/27: £42.40 to £233.56 towards glasses, free sight tests from 60 — and who pays nothing"
 description: "England has ten NHS optical voucher values: £42.40 (A) and £64.26 (B) for weaker single-vision prescriptions up to £212.40 (D), £73.10 to £233.56 (E–H) for bifocals, £217.58 (I) and £61.77 (J) for hospital prescriptions, plus £15.81 or £40.57 for complex lenses. The values have not changed since 1 May 2024 and are unchanged for 2026/27. Here is who gets a free NHS sight test, who gets a voucher (Universal Credit with take-home pay of £435 or £935 or less, Pension Credit Guarantee Credit, an HC2 certificate), the full value table with prism and tint supplements, and the three-month deadline for a refund."
+seo_title: "NHS optical vouchers 2026/27: £42.40 to £233.56 per pair"
+seo_desc: "NHS optical voucher values for 2026/27 from £42.40 to £233.56, who gets a free sight test from 60, and who qualifies for a voucher."
 slug: nhs-optical-vouchers-eye-tests-2026-27
 date: 2026-12-20
 tags: NHS optical vouchers, free NHS sight tests, NHS costs, cost of living, Universal Credit, Pension Credit, 2026-27

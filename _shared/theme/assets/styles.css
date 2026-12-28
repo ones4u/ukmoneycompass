@@ -228,3 +228,20 @@ tbody tr:hover { background: color-mix(in srgb, var(--surface) 60%, transparent)
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Partnership / Sponsorship floating button */
+.partner-fab {
+  position: fixed; right: 18px; bottom: 18px; z-index: 40;
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 10px 16px; border-radius: 999px;
+  background: var(--accent); color: #fff !important;
+  text-decoration: none; font-size: 0.9rem; font-weight: 600;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 18%);
+  border: 1px solid rgb(255 255 255 / 18%);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.partner-fab:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgb(0 0 0 / 24%); }
+.partner-fab-icon { font-size: 1rem; line-height: 1; }
+@media (max-width: 640px) {
+  .partner-fab { right: 12px; bottom: 12px; padding: 9px 13px; font-size: 0.84rem; }
+}

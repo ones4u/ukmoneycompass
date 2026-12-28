@@ -6,19 +6,26 @@
 <title>{{TITLE}}</title>
 <meta name="description" content="{{DESCRIPTION}}">
 <link rel="canonical" href="{{CANONICAL}}">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="robots" content="{{ROBOTS}}">
 <meta property="og:site_name" content="{{SITE_NAME}}">
 <meta property="og:title" content="{{TITLE}}">
 <meta property="og:description" content="{{DESCRIPTION}}">
 <meta property="og:type" content="{{OG_TYPE}}">
 <meta property="og:url" content="{{CANONICAL}}">
+<meta property="og:image" content="{{OG_IMAGE}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{OG_IMAGE_ALT}}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{TITLE}}">
 <meta name="twitter:description" content="{{DESCRIPTION}}">
+<meta name="twitter:image" content="{{OG_IMAGE}}">
+<meta name="twitter:image:alt" content="{{OG_IMAGE_ALT}}">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/styles.css">
 <link rel="stylesheet" href="/assets/theme.css">
 <link rel="alternate" type="application/rss+xml" title="{{SITE_TITLE}} RSS" href="/feed.xml">
+{{JSONLD}}
 {{EXTRA_HEAD}}
 </head>
 <body class="{{BODY_CLASS}}" data-ga4="{{GA4_ID}}">
@@ -46,6 +53,7 @@
     <nav class="footer-nav" aria-label="Footer">
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
+      <a href="mailto:contact@{{SITE_DOMAIN}}?subject=Partnership%20%2F%20Sponsorship%20Inquiry">Partner / Sponsor</a>
       <a href="/privacy/">Privacy</a>
       <a href="/affiliate-disclosure/">Affiliate disclosure</a>
       <a href="/feed.xml">RSS</a>
@@ -55,6 +63,11 @@
     <p>© {{YEAR}} {{SITE_NAME}}. Written and edited independently. Contact: <a href="mailto:{{EMAIL}}">{{EMAIL}}</a></p>
   </div>
 </footer>
+
+<a class="partner-fab" href="mailto:contact@{{SITE_DOMAIN}}?subject=Partnership%20%2F%20Sponsorship%20Inquiry" aria-label="Partnership and sponsorship inquiries">
+  <span class="partner-fab-icon" aria-hidden="true">✉️</span>
+  <span class="partner-fab-label">Partner / Sponsor</span>
+</a>
 
 <div class="cookie-banner" id="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie notice" hidden>
   <div class="cookie-inner">
