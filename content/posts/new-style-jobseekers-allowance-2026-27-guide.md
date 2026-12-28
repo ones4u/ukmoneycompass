@@ -1,6 +1,7 @@
 ---
 title: "New Style Jobseeker's Allowance in 2026/27: £75.65 or £95.55 a week for up to 182 days — the Class 1 record, the £5 earnings disregard and the 3 January 2027 change"
 description: "New Style Jobseeker's Allowance pays up to £75.65 a week under 25 and £95.55 a week at 25 or over in 2026/27, for up to 182 days, to people who paid Class 1 National Insurance as employees. Savings do not reduce it, but earnings over £5 a week do. From 3 January 2027 the two tax years DWP checks move forward a year, and the 2027/28 rates are proposed at £78.30 and £98.90."
+seo_title: "New Style Jobseeker's Allowance 2026/27: rates and rules"
 slug: new-style-jobseekers-allowance-2026-27-guide
 date: 2026-12-19
 tags: Jobseeker's Allowance, benefits, National Insurance, 2026-27

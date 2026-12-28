@@ -2,6 +2,7 @@
 title: "R&D tax relief in 2026/27: the merged scheme's 20% credit (16.2% net), ERIS's 186% deduction and 14.5% credit (up to 27%), the 30% intensity test and the 65% contractor cap"
 description: "For accounting periods beginning on or after 1 April 2024, R&D tax relief means two schemes: the merged R&D expenditure credit — 20% of qualifying spend, taxable, worth 15% net for a 25% Corporation Tax payer and 16.2% for a loss-maker or small-profits company — and enhanced R&D intensive support for loss-making SMEs that spend at least 30% of total expenditure on R&D, giving an extra 86% deduction and a payable credit of 14.5% of the surrenderable loss (up to 26.97p per £1). Worked examples from £50,000 to £250,000, the £20,000 + 300% PAYE cap, the 65% rule for unconnected contractors and workers, claim deadlines, and what Budget 2026 changed. Checked 27 December 2026."
 slug: rd-tax-relief-2026-27-merged-scheme-20-percent-rdec-16-2-net-eris-186-percent-14-5-credit-30-percent-intensity-65-percent-contractor-cap
+seo_desc: "R&D tax relief 2026/27: merged scheme 20% credit (16.2% net), ERIS 186% deduction and 14.5% credit, 30% intensity test and 65% cap."
 date: 2026-12-27
 tags: R&D tax relief, R&D tax credit, merged scheme, RDEC, ERIS, SME, intensity condition, PAYE cap, Corporation Tax, 2026/27
 ---
