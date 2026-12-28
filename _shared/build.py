@@ -279,8 +279,9 @@ def ebook_callout(site):
     """Post-end callout for the site's companion ebook.
 
     Rendered only when site.json carries an "ebook" object, so sites without
-    a matching book (promptworkhq, maple-aussie-guide, global-calc-hub) never
-    show a card. Payhip is the primary button; Gumroad is the quiet alternative.
+    a matching book never show a card. Payhip is the primary button; a Gumroad
+    alternative is shown only when the book carries a Gumroad URL (the books
+    published on Payhip alone have no gumroad key).
     """
     book = site.get("ebook")
     if not book:
@@ -290,6 +291,11 @@ def ebook_callout(site):
     specs_html = f'\n        <ul class="ebook-specs">{specs}</ul>' if specs else ""
     price = book.get("price", "")
     label = book.get("payhip_label") or (f"Buy on Payhip ({price})" if price else "Buy on Payhip")
+    alt_html = ""
+    if book.get("gumroad"):
+        alt_html = (
+            f'\n          <a class="ebook-alt" href="{esc(book["gumroad"], quote=True)}" rel="noopener">Also on Gumroad</a>'
+        )
     note = book.get("note", "")
     note_html = f'\n        <p class="ebook-note">{esc(note)}</p>' if note else ""
     return f"""
@@ -298,8 +304,7 @@ def ebook_callout(site):
         <h2 class="ebook-title">{esc(book['title'])}</h2>
         <p class="ebook-blurb">{esc(book.get('blurb', ''))}</p>{specs_html}
         <p class="ebook-actions">
-          <a class="button ebook-buy" href="{esc(book['payhip'], quote=True)}" rel="noopener">{esc(label)}</a>
-          <a class="ebook-alt" href="{esc(book['gumroad'], quote=True)}" rel="noopener">Also on Gumroad</a>
+          <a class="button ebook-buy" href="{esc(book['payhip'], quote=True)}" rel="noopener">{esc(label)}</a>{alt_html}
         </p>{note_html}
       </aside>"""
 
