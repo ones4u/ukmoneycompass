@@ -138,7 +138,7 @@ The law excludes from "chargeable securities" shares that are **admitted to trad
 | **AIM Italia** of Borsa Italiana | 21 June 2019 |
 | **Euronext Access Dublin** | **31 July 2026** |
 
-That is **17 venues** on HMRC's current list. The newest, **Euronext Access Dublin**, was added on **31 July 2026** — the list is updated from time to time, so check the manual page rather than an old blog post.
+That is **15 venues** on HMRC's current list. The newest, **Euronext Access Dublin**, was added on **31 July 2026** — the list is updated from time to time, so check the manual page rather than an old blog post.
 
 **The market must itself qualify.** To be a recognised growth market, a market must meet a market capitalisation condition and a growth condition. The Autumn Statement 2023 measure widened access: the exemption was opened to FCA-regulated multilateral trading facilities and the requirement updated so that the **majority of companies on a market accessing the exemption must have a market capitalisation of less than £450 million** — up from the previous cap of **£170 million**.
 
@@ -167,9 +167,7 @@ The higher rate is the one most often misunderstood, so keep it separate:
 
 **Off-market notice: what HMRC asks for.** Buyer and seller details; what and how many securities have been transferred; any relief or exemption claimed; details of the payment or other exchange, including monetary value; and a reference number you choose so HMRC can identify the payment. Where several transactions fall in one reporting period, give details of each one. Allow **3 working days** for the notice to reach HMRC.
 
-**Payment details (as published by HMRC, updated 13 November 2026).** UK accounts: sort code **08 32 10**, account number **12237210**, account name **HMRC Stamp Office Shares Unit**. Overseas accounts: IBAN **GB89 BARC 2011 4733 7025 96**, BIC **BARCGB22**, account name **HMRC SDRT**, paid in pounds sterling. CHAPS or Faster Payments can be submitted the same or next day; Bacs needs 3 working days. If a deadline falls on a weekend or bank holiday, the payment must reach HMRC by the end of the previous working day.
-
-**Direct Debit** is not available for SDRT; the "7 extra days" Direct Debit concession belongs to other taxes.
+**Payment details (as published by HMRC, updated 13 November 2026).** UK accounts: sort code **08 32 10**, account number **12237210**, account name **HMRC Stamp Office Shares Unit**. Overseas accounts: IBAN **GB89 BARC 2011 4733 7025 96**, BIC **BARCGB22**, account name **HMRC SDRT**, paid in pounds sterling. CHAPS or Faster Payments can be submitted the same or next day; Bacs needs 3 working days. If a deadline falls on a weekend or bank holiday, the payment must reach HMRC by the end of the previous working day. HMRC's payment page lists bank transfer only — there is no Direct Debit option set out for SDRT.
 
 ## Penalties and interest if you get it wrong
 
@@ -217,7 +215,7 @@ If too much SDRT was paid — because the amount put into CREST was wrong, or an
 - **"Late 2027" is the only date given so far.** The July 2026 consultation response said the government was "aiming to introduce the STT and the new digital service in 2027" and would provide an update on the commencement date "in the Autumn". The October 2026 TIIN and Budget 2026 say **late 2027**, to be switched on by a **commencement order** — there is no commencement date in the legislation itself yet.
 - **Record-keeping: 4 years or 6 years?** HMRC's compliance-checks guidance says keep SDRT records for a minimum of **4 years** from the effective date. The reliefs and exemptions guidance says HMRC can ask to see proof that an off-market transfer was exempt for up to **6 years** after the transaction date. If you rely on an exemption, keep the evidence for 6 years.
 - **The 1.5% charge on foreign shares.** The rate at 1.5% is described in HMRC's general guide as applying to transfers into "some" schemes, and the manual says the 1.5% charge does not apply to foreign shares even when they sit on a UK register or are paired with UK shares. Products marketed as holding UK shares through overseas structures should be checked against the specific scheme.
-- **The growth market list is a moving target.** HMRC's manual lists **17** recognised growth markets; **Euronext Access Dublin** became the newest on 31 July 2026, and the list has been added to six times since 2014. A market that is absent from the list today is not exempt today.
+- **The growth market list is a moving target.** HMRC's manual lists **15** recognised growth markets; **Euronext Access Dublin** became the newest on 31 July 2026, and the list has been added to six times since 2014. A market that is absent from the list today is not exempt today.
 - **The cap in the 2023 measure is a condition on the market, not on the share.** The £450 million market capitalisation test is applied to the majority of companies on the market seeking access to the exemption; it is not an individual company's market cap limit. A company on a recognised growth market that is also listed on a recognised stock exchange loses the exemption, because the exemption excludes listed shares.
 - **The 1.5% changes are law-to-be.** The 13 July 2026 consultation outcome confirms the government "will proceed" with the depositary receipt, market value, notification and liable/accountable person changes, but the legislation depends on Finance Bill 2026-27.
 - **Not covered here:** Stamp Duty Land Tax on property (see our [SDLT guide](/blog/stamp-duty-land-tax-2026-27-guide/)), Capital Gains Tax on the sale of the shares afterwards (see [Capital Gains Tax 2026/27](/blog/capital-gains-tax-2026-27-guide/)) and dividend tax (see [dividend tax 2026/27](/blog/dividend-tax-2026-27-guide/)).
@@ -242,7 +240,7 @@ There will also be a **new digital service** for transfers outside CREST, so the
 
 ## Practical checklist for 2026/27
 
-1. **Electronic UK share purchase**: budget the 0.5% SDRT — a £10,000 trade costs £50, and there is no minimum threshold you avoid; it applies from the first pound.
+1. **Electronic UK share purchase**: budget the 0.5% SDRT — a £10,000 trade costs £50. Unlike the paper route there is no £1,000 threshold to clear; the charge applies from the first pound.
 2. **AIM, AQSE Growth Market or another recognised growth market** (and not listed elsewhere): **0%** — if you have been charged SDRT, ask the broker first, then claim a refund from HMRC.
 3. **Gift, inheritance, divorce, marriage, trustee transfer, liquidation**: check the exemption and keep the paperwork for **6 years**.
 4. **Paper stock transfer form**: only over **£1,000**; 0.5% rounded **up** to the nearest £5; send and pay within **30 days**.
