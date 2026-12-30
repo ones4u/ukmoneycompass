@@ -6,6 +6,12 @@ date: 2026-12-20
 tags: passport fees, HM Passport Office, UK passport, passport renewal, fast track, Check and Send, travel, 2026-27, overseas passport
 ---
 
+## Quick Summary (TL;DR)
+
+- **A standard adult passport renewed online from inside the UK costs £102 in 2026/27** — £115.50 on a paper form — and the 54-page frequent traveller version £116 online (£129.50 on paper); a child passport is £66.50 online or £80 on paper. These are the fees set on 8 April 2026.
+- **Urgent options add a flat £90 for one-week fast track (£192 adult, £156.50 child) or £137.50 for the one-day premium service** — £239.50 for a 34-page adult renewal, £253.50 for 54 pages — which is open to adult renewals only; both need an appointment at a passport office.
+- **Post Office Check and Send adds £16, cancelling an appointment inside 48 hours costs a £34.50 admin fee, and standard UK applications are usually decided within 3 weeks.** You cannot use the urgent services for a first adult passport, or from overseas.
+
 **A standard adult passport renewed online from within the UK costs £102 in 2026/27 — and £115.50 if you send a paper form instead.** The same passport in its 54-page frequent traveller version is £116 online or £129.50 on paper, and a child passport is £66.50 online or £80 on paper. Those are the fees that have applied since **8 April 2026**, when HM Passport Office put through its latest increase: the adult online fee rose from £94.50, the child online fee from £61.50, and postal and premium fees rose by similar proportions.
 
 The headline is simple: apply online and you save £13.50 per passport against paper. Go urgent and you pay a flat **£90 extra** for the one-week fast track service (adult or child), or **£137.50 extra** for the one-day premium service, which is open to adult renewals only.
@@ -106,6 +112,24 @@ One wording point worth knowing when you compare HM Passport Office's pages: *Ab
 ## Photo rules for the online application
 
 You need a **new digital photo** for every new passport, taken in the **last month**, even if your appearance has not changed. A photo from a booth or shop (with a code) is more likely to be approved than a selfie. The digital rules: clear and in focus, in colour, unaltered by software, **at least 600 pixels wide and 750 pixels tall**, between **50KB and 10MB**, plain light-coloured background, no other people or objects, mouth closed, eyes visible, no head covering except for religious or medical reasons, and no glasses unless you must wear them. Children must be alone in the picture; babies under 6 do not have to look straight at the camera.
+
+## Frequently Asked Questions
+
+### How much does a UK passport cost in 2026/27?
+
+From inside the UK, a standard adult passport is **£102 online or £115.50 on paper**, and the 54-page frequent traveller version £116 online or £129.50 on paper. A child passport is **£66.50 online or £80 on paper** (54-page: £80.50 online or £94 on paper). Online is £13.50 cheaper on every row. The fees have applied since 8 April 2026.
+
+### Can I get a UK passport urgently, and what does it cost?
+
+Yes, if you are in the UK and renewing an adult passport or replacing a lost, stolen or damaged one. The **one-day premium service is £239.50** (34 pages) or £253.50 (54 pages) and is open to **adult renewals only**: the earliest appointment is 2 days after you apply and the passport is ready to collect 4 hours after the appointment. **One-week fast track is £192** (34 pages) or £206 (54 pages) for an adult and **£156.50** or £170.50 for a child. First adult passports and applicants outside the UK cannot use either service.
+
+### How long does a UK passport application take?
+
+HM Passport Office says standard UK applications are usually decided **within 3 weeks**, counted from when it receives your documents — 99.7% of standard UK applications needing no further information were processed within 3 weeks in 2025. It says you will be told within 3 weeks if more information or an interview is needed. Apply from overseas and the timescales are different.
+
+### What extra fees are there besides the passport fee?
+
+Post Office Check and Send adds **£16** (digital Check and Send includes the photo; paper Check and Send does not). Returning supporting documents by secure delivery is **£5** (free by second-class post). Cancelling a passport office appointment inside 48 hours, or applying again while an application is pending, carries a **£34.50 admin fee**; missing an appointment is not refunded. Photos for paper Check and Send are paid separately.
 
 ## Sources
 

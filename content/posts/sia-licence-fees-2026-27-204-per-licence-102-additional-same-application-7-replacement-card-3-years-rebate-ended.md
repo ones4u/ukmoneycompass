@@ -1,7 +1,7 @@
 ---
 title: "SIA licence fees in 2026/27: £204 per licence since 1 April 2026, £102 for each additional licence applied for on the same day and £7 for a replacement card — the £20 rebate is gone, and a licence still lasts three years"
 description: "The Security Industry Authority licence fee is £204 for one licence from 1 April 2026, the same for a first application and a renewal. The £20 rebate that had held it at £184 since April 2020 ended on 31 March 2026. A second licence applied for on the same day and on the same application form costs £102 (50% off) — a rule that changed on 1 June 2026 — but a vehicle immobiliser licence is always £204 and lasts only one year instead of three. A replacement licence card costs £7. The fee is non-refundable, paid in full before the SIA processes the application, and training for the licence-linked qualification is extra. Checked 31 December 2026."
-seo_title: "SIA licence fees 2026/27: £204 a licence, £102 extra, £7 card"
+seo_title: "SIA licence fees 2026/27: £204 each, £102 extra, £7 card"
 seo_desc: "SIA licence fee 2026/27: £204 per licence (up from £184 as the £20 rebate ended), £102 for a second licence on the same application, £7 replacement card."
 slug: sia-licence-fees-2026-27-204-per-licence-102-additional-same-application-7-replacement-card-3-years-rebate-ended
 date: 2026-12-31
