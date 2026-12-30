@@ -16,6 +16,8 @@ UK Money Compass publishes original English guides, each checked against officia
 
 ## Key guides
 
+- [Waste carrier registration fees 2026/27: England £191.02, £130.25 renewal, £49.62 change](https://ukmoneycompass.com/blog/waste-carrier-registration-fees-2026-27-environment-agency-england-191-02-renewal-130-25-change-49-62-upper-lower-tier-wales-184-scotland-304-10-northern-ireland-199/): Environment Agency upper tier registration £191.02, renewal every 3 years £130.25, change what the organisation does £49.62, lower tier usually free; Wales £184/£126, Scotland £304.10/£198.55 (own waste £0), Northern Ireland £199/£100/£51 from 15 December 2026; England moves to waste controlling and transporting permits from July 2027, with indicative fees of £340 to £4,200 not yet final.
+- [HMRC money laundering supervision fees 2026/27: £300 application, £400 per premises, £500 fit and proper, £40 approval](https://ukmoneycompass.com/blog/hmrc-money-laundering-supervision-fees-2026-27-300-application-400-premises-500-fit-proper-40-approval-annual-declaration-small-business-refund/): HMRC AML fees: £300 one-off application fee, £400 per premises at registration and annually, £500 fit and proper test per person for MSBs and TCSPs, £40 approval check per BOOM for estate agents, letting agents, accountants, high value dealers and art market participants; small business reduction refunds £500 in year one and £200 a year after for turnover under £5,000; fees changed on 1 December 2025.
 - [Planning application fees in England from 8 December 2026: £575 house, £752 new home](https://ukmoneycompass.com/blog/planning-application-fees-england-8-december-2026-householder-575-new-home-752-outline-719-prior-approval-310-permission-in-principle-825/): England's planning fees from 8 December 2026 (S.I. 2026/1192): householder £575 (was £548), new home £752 per dwellinghouse (was £610), 10–49 homes £818, outline £719 per 0.1 hectare, permission in principle a flat £825, prior approval £310, reserved matters £749; old fees for applications made before 8 December 2026; 3.5% indexation on 1 April 2027.
 - [UK apostille and legalisation fees 2026/27: £45 standard, £35 e-Apostille](https://ukmoneycompass.com/blog/uk-apostille-legalisation-fees-2026-27-fcdo-legalisation-office-standard-45-e-apostille-35-next-day-40-restricted-urgent-100-courier-6-32-42/): FCDO Legalisation Office fees: standard paper-based £45, e-Apostille £35, next-day £40 and restricted urgent £100 (registered businesses only), courier £6 UK / £32 Europe / £42 rest of world per 1.5kg, standard service usually up to 25 working days; e-Apostille not available for GRO, ACRO, DBS or fingerprint certificates.
 - [UK family court fees 2026/27: £270 for children, £212 adoption, £628 divorce](https://ukmoneycompass.com/blog/uk-family-court-fees-2026-27-children-act-270-adoption-212-divorce-628-financial-order-321-enforcement-117-appeals-146-251-searches-89/): Family court fees from 13 July 2026 (S.I. 2026/642): Children Act application £270, adoption £212, placement order £570, divorce £628, financial order £321 or £62 by consent, on-notice application £195, appeal £146 or £251, national index search £89.
@@ -53,7 +55,7 @@ UK Money Compass publishes original English guides, each checked against officia
 - Sitemap: https://ukmoneycompass.com/sitemap.xml
 - Contact: contact@ukmoneycompass.com
 - Language: English (en)
-- Guides are published daily; the newest guide is dated 2026-12-30.
+- Guides are published daily; the newest guide is dated 2026-12-31.
 
 ## Citation
 
