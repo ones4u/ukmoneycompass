@@ -16,6 +16,8 @@ UK Money Compass publishes original English guides, each checked against officia
 
 ## Key guides
 
+- [DVLA vehicle registration, V5C and personalised number plate fees 2026/27](https://ukmoneycompass.com/blog/dvla-vehicle-registration-v5c-personalised-number-plate-fees-2026-27-new-registration-55-v5c-replacement-25-v62-retention-transfer-80-auction-from-130-renew-free/): DVLA charges £55 to register and tax a new vehicle for the first time, £25 for a V5C replacement or a V62, and £80 to take a private number off a vehicle; assigning a V750 or V778 is free, renewing every 10 years is free, buying from DVLA starts at £250.
+- [Alcohol licensing fees 2026/27: premises licence bands A to E, the D and E multipliers, personal licence £37 and TEN £21](https://ukmoneycompass.com/blog/alcohol-licensing-fees-2026-27-premises-licence-bands-a-to-e-100-635-multiplier-900-1905-annual-70-350-personal-licence-37-ten-21-large-event-1000-64000/): England and Wales premises licence fees are £100–£635 by rateable value, with a ×2 or ×3 multiplier for alcohol-led band D and E premises (£900/£1,905 to apply, £640/£1,050 a year), annual charges £70–£350, personal licence £37, temporary event notice £21, minor variation £89, large-event fees up to £64,000.
 - [UK driving licence fees 2026/27: £34 provisional, £119 total](https://ukmoneycompass.com/blog/uk-driving-licence-fees-2026-27-dvla-provisional-renewal-test-costs/): DVLA licence fees 2026/27: first provisional £34, renewal £14, replacement £20, plus £23 theory and £62 practical — £119 to a full licence.
 - [Free school meals 2026/27: all Universal Credit pupils](https://ukmoneycompass.com/blog/free-school-meals-2026-27-universal-credit-targeted-expanded-fsm/): From September 2026 every child in a household on Universal Credit gets a free school meal in England: targeted vs expanded FSM and the £505 rate.
 - [NHS optical vouchers 2026/27: £42.40 to £233.56 per pair](https://ukmoneycompass.com/blog/nhs-optical-vouchers-eye-tests-2026-27/): NHS optical voucher values for 2026/27 from £42.40 to £233.56, who gets a free sight test from 60, and who qualifies for a voucher.
@@ -43,7 +45,7 @@ UK Money Compass publishes original English guides, each checked against officia
 - Sitemap: https://ukmoneycompass.com/sitemap.xml
 - Contact: contact@ukmoneycompass.com
 - Language: English (en)
-- Guides are published daily; the newest guide is dated 2026-12-29.
+- Guides are published daily; the newest guide is dated 2026-12-30.
 
 ## Citation
 
