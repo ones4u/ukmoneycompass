@@ -6,6 +6,12 @@ date: 2026-12-16
 tags: tax, income, allowances
 ---
 
+## Quick Summary (TL;DR)
+
+- **For 2026/27 the Personal Allowance is £12,570, then income tax is 20% from £12,571 to £50,270, 40% from £50,271 to £125,140 and 45% above £125,140.** These are the rates for England, Wales and Northern Ireland; Scotland sets its own bands for non-savings, non-dividend income.
+- **The Personal Allowance is withdrawn by £1 for every £2 of adjusted net income above £100,000**, which makes the effective marginal rate 60% between £100,000 and £125,140, where the allowance reaches £0.
+- **Savings interest and dividends have their own allowances for 2026/27:** a £5,000 starting rate for savings for lower incomes, a Personal Savings Allowance of £1,000 (basic), £500 (higher) or £0 (additional), and a £500 dividend allowance taxed at 10.75%, 35.75% or 39.35% above it.
+
 The UK income tax system looks simple from a distance — three rates and a tax-free allowance — and gets awkward in two places that affect a lot of people: just above £100,000, and anywhere savings interest or dividends are involved.
 
 Everything below is for the **2026/27 tax year, which runs from 6 April 2026 to 5 April 2027**, and is taken from GOV.UK's current rates and allowances pages, checked on 17 December 2026. Scotland sets its own income tax bands for non-savings, non-dividend income, so a Scottish taxpayer's bill can differ from the table below.
@@ -83,6 +89,24 @@ GOV.UK's example for this year: £3,000 of dividends plus £29,570 of wages give
 ## What this guide is not
 
 It is a summary of published rules, not tax advice on your circumstances. It ignores National Insurance, student loan repayments, Scottish rates, the High Income Child Benefit Charge and every relief that depends on your personal position. For anything beyond a straightforward salary, use HMRC's own calculators or a qualified adviser.
+
+## Frequently Asked Questions
+
+### What are the UK income tax bands for 2026/27?
+
+For 2026/27 the Personal Allowance is £12,570. Taxable income from £12,571 to £50,270 is taxed at 20% (basic rate), £50,271 to £125,140 at 40% (higher rate) and over £125,140 at 45% (additional rate). "Taxable income" is income after the Personal Allowance has been subtracted. Scotland has separate bands for non-savings, non-dividend income.
+
+### Why is the effective tax rate 60% between £100,000 and £125,140?
+
+Because the Personal Allowance is withdrawn by £1 for every £2 of adjusted net income above £100,000. Each extra £2 of income adds £1 of taxable income and removes £1 of allowance, so the 40% higher rate applies to twice the income — an effective 60% rate until the allowance is gone at £125,140. An employee on £110,000 has a Personal Allowance of £7,570 and pays £33,432 of income tax.
+
+### How much savings interest is tax-free in 2026/27?
+
+Three allowances apply in order: whatever is left of the Personal Allowance; the starting rate for savings, up to £5,000 of interest (only if other taxable income is less than £17,570, reduced by £1 for every £1 above the Personal Allowance); and the Personal Savings Allowance of £1,000 for basic-rate, £500 for higher-rate and £0 for additional-rate taxpayers. On GOV.UK's example, a basic-rate taxpayer with £1,300 of interest pays 20% on £300 — £60.
+
+### What is the dividend allowance and dividend tax rate for 2026/27?
+
+The dividend allowance is £500, taxed at 0%. Dividend tax above it is 10.75% (basic rate), 35.75% (higher rate) or 39.35% (additional rate). Dividends from shares held in an ISA are not taxed at all, and the £500 allowance uses up part of the basic-rate band even though no tax is charged on it.
 
 ## Sources
 

@@ -463,37 +463,104 @@ def home_jsonld(site, origin) -> str:
     })
 
 
+def faq_from_body(body: str):
+    """Q&A pairs from a '## Frequently Asked Questions' section.
+
+    Each question is a level-3 heading (### ...) inside that section and its
+    answer is the text up to the next heading. Returns [] when the section is
+    missing or empty, so posts without an FAQ keep their schema unchanged.
+    """
+    lines = (body or "").replace("\r\n", "\n").split("\n")
+    in_faq = False
+    items = []
+    question = None
+    answer = []
+
+    def plain(text: str) -> str:
+        text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
+        text = re.sub(r"<[^>]+>", "", text)
+        text = text.replace("**", "").replace("__", "").replace("`", "")
+        text = re.sub(r"(?<![\w*])\*([^*\n]+)\*(?![\w*])", r"\1", text)
+        return " ".join(text.split())
+
+    def close():
+        if question and answer:
+            items.append((plain(question), plain(" ".join(answer))))
+
+    for raw in lines:
+        line = raw.strip()
+        if re.match(r"^##\s+", line):
+            if in_faq:
+                close()
+                break
+            if re.match(r"^##\s+(frequently asked questions|faqs?)\b", line, re.I):
+                in_faq = True
+            continue
+        if not in_faq:
+            continue
+        m = re.match(r"^###\s+(.+)$", line)
+        if m:
+            close()
+            question, answer = m.group(1).strip(), []
+            continue
+        if question is not None and line:
+            answer.append(line)
+    else:
+        if in_faq:
+            close()
+    return [(q, a) for q, a in items if q and a]
+
+
+def faq_node(url, faqs):
+    return {
+        "@type": "FAQPage",
+        "@id": f"{url}#faq",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": q,
+                "acceptedAnswer": {"@type": "Answer", "text": a},
+            }
+            for q, a in faqs
+        ],
+    }
+
+
 def post_jsonld(site, origin, post, url, headline, description, image) -> str:
     published = post.get("date", "")
     modified = post.get("date_modified") or post.get("updated") or published
+    graph = [
+        {
+            "@type": "BlogPosting",
+            "@id": f"{url}#article",
+            "headline": headline,
+            "description": description,
+            "datePublished": published,
+            "dateModified": modified,
+            "inLanguage": "en",
+            "author": {
+                "@type": "Organization",
+                "name": site.get("author", site["name"]),
+                "url": f"{origin}/",
+            },
+            "publisher": organization_node(site, origin),
+            "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+            "image": {"@type": "ImageObject", "url": image, "width": 1200, "height": 630},
+            "url": url,
+            "isPartOf": {"@type": "Blog", "@id": f"{origin}/blog/#blog", "name": f"{site['name']} guides"},
+        },
+        breadcrumb_node([
+            ("Home", f"{origin}/"),
+            ("Guides", f"{origin}/blog/"),
+            (headline, url),
+        ]),
+    ]
+    faqs = faq_from_body(post.get("body", ""))
+    if faqs:
+        graph.append(faq_node(url, faqs))
     return jsonld_script({
         "@context": "https://schema.org",
-        "@graph": [
-            {
-                "@type": "BlogPosting",
-                "@id": f"{url}#article",
-                "headline": headline,
-                "description": description,
-                "datePublished": published,
-                "dateModified": modified,
-                "inLanguage": "en",
-                "author": {
-                    "@type": "Organization",
-                    "name": site.get("author", site["name"]),
-                    "url": f"{origin}/",
-                },
-                "publisher": organization_node(site, origin),
-                "mainEntityOfPage": {"@type": "WebPage", "@id": url},
-                "image": {"@type": "ImageObject", "url": image, "width": 1200, "height": 630},
-                "url": url,
-                "isPartOf": {"@type": "Blog", "@id": f"{origin}/blog/#blog", "name": f"{site['name']} guides"},
-            },
-            breadcrumb_node([
-                ("Home", f"{origin}/"),
-                ("Guides", f"{origin}/blog/"),
-                (headline, url),
-            ]),
-        ],
+        "@graph": graph,
     })
 
 
