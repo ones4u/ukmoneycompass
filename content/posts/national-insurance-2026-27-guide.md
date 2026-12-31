@@ -6,6 +6,12 @@ date: 2026-12-17
 tags: national insurance, tax, state pension
 ---
 
+## Quick Summary (TL;DR)
+
+- **Employees pay Class 1 National Insurance at 8% on earnings from £242.01 to £967 a week (£1,048.01 to £4,189 a month, £12,570 to £50,270 a year) and 2% above that, with nothing on the first £242 a week.** Employers pay **15%** on earnings above **£96 a week (£5,000 a year)**. On a £35,000 salary the employee pays £1,794.40 a year; on £60,000, £3,210.60.
+- **The self-employed pay Class 4 at 6% on profits from £12,570 to £50,270 and 2% above, and Class 2 is treated as paid if profits are £7,105 or more a year.** Below £7,105, voluntary Class 2 is £3.65 a week; voluntary Class 3 for gaps is **£18.40 a week (£956.80 for a full year)**, normally for the past six tax years.
+- **The full new State Pension is £241.30 a week (£12,547.60 a year) for 2026/27, with 35 qualifying years needed for the full amount and at least 10 for anything.** The State Pension age rises from 66 to 67 between April 2026 and March 2028. Checked 17 December 2026; figures re-checked against GOV.UK's 2026 to 2027 rates and thresholds on 31 December 2026.
+
 National Insurance (NI) is charged differently depending on whether you are employed, self-employed or running a company, and the thresholds do not line up with income tax. This guide sets out the 2026/27 figures — 6 April 2026 to 5 April 2027 — for employees, employers and the self-employed, then covers qualifying years, voluntary contributions and what they buy you.
 
 ## Class 1: employees
@@ -91,7 +97,33 @@ Use the Check your State Pension service on GOV.UK to see your National Insuranc
 
 It is a summary of published rates for 2026/27, not tax advice on your circumstances. It does not cover company directors' annual earnings methods, the Employment Allowance, the Health and Social Care Levy history, or overseas contributions rules, which changed on 6 April 2026. For a position that is not straightforward, use HMRC's calculators or a qualified adviser.
 
-## Sources
+## Frequently Asked Questions
+
+### How much National Insurance do I pay in 2026/27 if I am employed?
+
+Class 1 category A (the standard category) is **0% up to £242 a week, 8% from £242.01 to £967 a week and 2% above £967 a week**. On a £35,000 salary that is £1,794.40 a year (about £149.53 a month); on £60,000 it is £3,210.60 a year, made up of 8% on £37,700 and 2% on £9,730.
+
+### What is the employer National Insurance rate in 2026/27?
+
+Employers pay secondary Class 1 contributions at **15%** on earnings above the **£96-a-week (£417 a month, £5,000 a year) secondary threshold**. There is a 0% rate up to higher thresholds for under-21s, apprentices under 25, qualifying veterans (up to £50,270 a year) and eligible Freeport and Investment Zone employees (up to £25,000 a year).
+
+### How much National Insurance do the self-employed pay?
+
+**Class 4 at 6%** on profits from £12,570 to £50,270 and **2%** above £50,270. **Class 2 (£3.65 a week)** is treated as paid if profits are **£7,105 or more** a year; below that you pay nothing but can choose to pay voluntary Class 2. On £40,000 of profits, Class 4 is £1,645.80 a year.
+
+### Can I fill gaps in my National Insurance record with voluntary contributions?
+
+Yes: **Class 3 at £18.40 a week** (about £956.80 for a full year) and **Class 2 at £3.65 a week** for some people. You can normally pay for gaps in the **past six tax years**, with a deadline of 5 April each year — the deadline for 2025/26 is 5 April 2032. Check your State Pension forecast first: filling a gap does not always increase your pension.
+
+### How many qualifying years do I need for the full State Pension?
+
+**35 qualifying years** for the full new State Pension of **£241.30 a week (£12,547.60 a year)** in 2026/27, and at least **10** for anything at all. Fewer than 35 years gives a proportionate amount. Qualifying years come from work, self-employment, voluntary contributions and credits such as those for Child Benefit (claim it to get the credit for a child under 12) or caring.
+
+### What is the State Pension age in 2026/27?
+
+It is rising from **66 to 67 between April 2026 and March 2028** on a phased timetable based on date of birth. Check your own date on GOV.UK's State Pension age page before planning retirement dates.
+
+## Sources (re-checked 2026-12-31)
 
 - GOV.UK, [National Insurance: How much you pay](https://www.gov.uk/national-insurance/how-much-you-pay) — Class 1 employee rates 8% and 2%, Class 4 rates 6% and 2%, Class 2 £3.65 a week, checked 17 December 2026.
 - GOV.UK, [Rates and thresholds for employers 2026 to 2027](https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027) — all Class 1 thresholds and rates, employer 15%, Class 1A and 1B, checked 17 December 2026.
@@ -102,3 +134,4 @@ It is a summary of published rates for 2026/27, not tax advice on your circumsta
 - GOV.UK, [Benefit and pension rates 2026 to 2027](https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027) — full new State Pension £241.30 a week, checked 17 December 2026.
 - GOV.UK / Tax Confident, [How the State Pension works](https://taxconfident.campaign.gov.uk/tax-in-retirement/how-state-pension-works/) — State Pension age rising from 66 to 67 between April 2026 and March 2028; £12,547.60 a year, checked 17 December 2026.
 - MoneyHelper, [Voluntary National Insurance contributions and the State Pension](https://www.moneyhelper.org.uk/en/pensions-and-retirement/state-pension/voluntary-national-insurance-contributions-and-the-state-pension) — £18.40 a week, £956.80 for a full year, checked 17 December 2026.
+- Re-checked on 31 December 2026: GOV.UK, [Rates and thresholds for employers 2026 to 2027](https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027) (last updated 1 December 2026) — Class 1 thresholds £129/£242/£96/£967 a week, employee 8%/2% category A, employer 15%, Class 1A and 1B 15%, Freeport and Investment Zone upper secondary threshold £481 a week; figures unchanged.
