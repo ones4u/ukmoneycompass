@@ -6,6 +6,12 @@ date: 2026-12-18
 tags: stamp duty, property, tax, buying a home
 ---
 
+## Quick Summary (TL;DR)
+
+- **For 2026/27 in England and Northern Ireland, residential SDLT is 0% up to £125,000, 2% on £125,001–£250,000, 5% on £250,001–£925,000, 10% on £925,001–£1.5 million and 12% above £1.5 million — charged only on the slice of the price in each band.** A £295,000 home pays **£4,750** (0% + 2% + 5%).
+- **First-time buyer relief gives £0 up to £300,000 and 5% on the slice from £300,001 to £500,000, capped at £5,000 — and it vanishes entirely above £500,000.** At £500,000 a first-time buyer pays **£10,000**; at £505,000 the bill is **£15,250**, a **£5,250 cliff for £5,000 more house**.
+- **An additional property adds 5 percentage points to every band (5/7/10/15/17%) and a non-resident adds another 2%**; the SDLT return and payment are due **within 14 days of completion**. Checked 18 December 2026; figures re-checked against GOV.UK on 31 December 2026.
+
 Stamp Duty Land Tax is the largest single cheque most buyers write on the day they complete, and it is charged in slices: the rate rises as the price crosses each threshold, but only on the slice above it. That structure produces two things worth understanding before you offer on a house — a marginal rate that is much higher than the headline, and one genuine cliff where a £5,000 increase in price costs £5,250 in tax.
 
 The figures below are HMRC's published residential SDLT rates and the higher-rates guidance for additional properties, checked on **18 December 2026**. They apply in **England and Northern Ireland**; Scotland has Land and Buildings Transaction Tax and Wales has Land Transaction Tax, with their own bands.
@@ -101,6 +107,28 @@ For a **new leasehold** purchase there are two SDLT charges: the rates above on 
 Mixed-use and non-residential property use a different rate table, and so do purchases by companies, trusts, shared ownership schemes and linked transactions. Reliefs such as multiple dwellings relief change the answer for portfolio buyers. Scotland's LBTT and Wales's LTT have their own bands and their own first-time buyer reliefs, which are not the same as the ones above. If a purchase involves any of these, the number HMRC's calculator produces — not this table — is the one that counts.
 
 The one number worth memorising: in England and Northern Ireland, every £1,000 above £250,000 adds **£50** to the bill for a single home, **£100** for a second home, and **£120** if you are also a non-resident.
+
+## Frequently Asked Questions
+
+### How much stamp duty do you pay on a £295,000 house in 2026/27?
+
+**£4,750.** SDLT is charged in slices: 0% on the first £125,000 (£0), 2% on the next £125,000 (£2,500) and 5% on the final £45,000 (£2,250). That is an effective rate of 1.61%. The same price costs a first-time buyer **£0**, and an additional-property buyer **£19,500**.
+
+### What is the first-time buyer stamp duty threshold?
+
+A first-time buyer pays **no SDLT up to £300,000** and **5% on the portion from £300,001 to £500,000**, so the maximum relief is **£5,000**. If the price is **over £500,000 the relief is lost completely**: buying at £500,000 costs £10,000, while buying at £505,000 costs **£15,250** — £5,250 more tax for £5,000 more house.
+
+### How much is the second-home stamp duty surcharge?
+
+The higher rates add **5 percentage points to every band** — 5%, 7%, 10%, 15% and 17% on a £125,000 / £250,000 / £925,000 / £1.5 million structure. They apply when you buy a residential property of £40,000 or more and, at the end of the day of completion, you own another residential property worth £40,000 or more anywhere in the world. If the new home **replaces your main residence and the old one is sold within 36 months**, the higher rates do not apply (claim a refund if you paid them upfront).
+
+### What is the non-resident stamp duty surcharge?
+
+A **2% surcharge** on top of the standard or higher rates if you were **not present in the UK for at least 183 days in the 12 months before the purchase**. It stacks with the second-home surcharge: a non-resident buying a £600,000 second home pays **£62,000** (7% + 9% + 12% on the three slices), against £20,000 for a UK resident buying their only home.
+
+### When do you have to file and pay stamp duty?
+
+The SDLT return and the payment are both due **within 14 days of completion**. Your solicitor or conveyancer usually files and pays on the day, but the deadline is yours if they do not, and late filing attracts penalties and interest. A new leasehold purchase also pays **1% on the net present value of the rent above £125,000**.
 
 ## Sources
 
