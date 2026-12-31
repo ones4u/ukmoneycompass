@@ -14,6 +14,27 @@ UK Money Compass publishes original English guides, each checked against officia
 
 2026, 2027, 2026-27, HMRC, 2026/27, benefits, England, Scotland, tax, Northern Ireland
 
+## Key hubs
+
+- [Home](https://ukmoneycompass.com/): the 2026/27 quick-reference table (income tax, National Insurance, State Pension, Child Benefit, ISA allowance, National Living Wage, Council Tax), what the site covers and the newest guides.
+- [All guides](https://ukmoneycompass.com/blog/): the complete index of 236 guides, newest first.
+- [About](https://ukmoneycompass.com/about/): who runs the site, how each guide is checked and the affiliate disclosure.
+
+## Evergreen core guides
+
+- [UK income tax in 2026/27: bands, the £100,000 taper, and the allowances people forget](https://ukmoneycompass.com/blog/uk-income-tax-2026-27/): The 2026/27 income tax bands, how the Personal Allowance disappears.
+- [National Insurance in 2026/27](https://ukmoneycompass.com/blog/national-insurance-2026-27-guide/): The employee, employer and self-employed National Insurance rates and thresholds for 2026/27, the voluntary rates for filling gaps.
+- [The State Pension in 2026/27: £241.30 a week, 35 qualifying years and what a top-up buys](https://ukmoneycompass.com/blog/state-pension-2026-27-guide/): The 2026/27 State Pension rates, how National Insurance qualifying years turn into weekly income, the 2026–28 rise to age 67.
+- [Child Benefit in 2026/27: £27.05 a week, the £60,000 threshold and the 61% band it creates](https://ukmoneycompass.com/blog/child-benefit-2026-27-guide/): The 2026/27 Child Benefit rates, what each family actually receives over a year, the three-month backdating rule.
+- [Council Tax in 2026/27: the bands, the 25% single-person discount and how to challenge](https://ukmoneycompass.com/blog/council-tax-2026-27-guide/): How Council Tax bands work in England, Wales and Scotland, what the average Band D bill is in 2026/27, who gets 25%.
+- [Stamp Duty in 2026/27: the £5,250 cliff at £500,000, the 5% second-home surcharge](https://ukmoneycompass.com/blog/stamp-duty-land-tax-2026-27-guide/): England and Northern Ireland's residential SDLT bands, the first-time buyer relief that disappears the moment the price passes £500,000.
+- [Inheritance Tax in 2026/27: £325,000, £175,000 and the £2.5 million relief cap](https://ukmoneycompass.com/blog/inheritance-tax-2026-27-guide/): Inheritance Tax is charged at 40% on what is left above the nil-rate bands.
+- [UK ISA allowance 2026/27: the £20,000 limit, four ISA types and what is protected](https://ukmoneycompass.com/blog/uk-isa-allowance-2026-27-guide/): What you can put in an ISA in 2026/27, how the four types share the £20,000 allowance, the Lifetime and Junior ISA limits, transfer and withdrawal rules.
+- [Student loans 2026/27: Plan 2 vs Plan 5, the £4,385 gap](https://ukmoneycompass.com/blog/student-loan-plan-2-vs-plan-5-2026-27/): Plan 2 vs Plan 5 in 2026/27: the £4,385 threshold gap, 30- vs 40-year terms, the 6% interest cap and what each plan takes from £30k, £35k and £45k.
+- [Wise vs Revolut vs Monzo: spending abroad costs in 2026](https://ukmoneycompass.com/blog/wise-revolut-monzo-spending-abroad/): Wise vs Revolut vs Monzo abroad in 2026: exchange allowances, weekend surcharges, ATM limits and the real rate each app bank uses.
+- [Self Assessment in 2025/26](https://ukmoneycompass.com/blog/self-assessment-tax-return-deadline-2027/): The 2025/26 tax return is due online by 23:59 on 31 January 2027, and the tax with it.
+- [Universal Credit in 2026/27](https://ukmoneycompass.com/blog/universal-credit-2026-27-rates-work-allowance/): Universal Credit's 2026/27 standard allowance is £338.58 for a single person under 25, £424.90 for a single person 25.
+
 ## Key guides
 
 - [Gambling Commission fees from 1 October 2026: the 25% rise and what an operating licence costs](https://ukmoneycompass.com/blog/gambling-commission-fees-2026-27-operating-licence-application-annual-25-percent-rise-1-october-2026-personal-licence-463-variation-50-corporate-control-200/): Gambling Commission fees under SI 2026/828 from 1 October 2026: 25% headline rise; non-remote A1 application/annual bingo £1,392/£1,200, general betting standard £2,178/£1,912, adult gaming centre £1,465/£1,262, pool betting £1,457/£1,244; remote F1 application/annual casino £8,185/£7,000, general betting real events £6,535/£5,937, gambling software £7,212/£7,394; remote casino G2 £55,060/£51,975; Personal Management Licence £463 application and £463 maintenance, Personal Functional Licence £231/£181; change of corporate control £200 fixed or 25%/75% of application fee; variation £50 or £200; supplementary licence £206/£352/£469; single machine permit £50; society lottery fees frozen (£235 application, £400 annual at A1); general betting (limited) moved to GGY bands £252–£1,603 annual; first annual fee 75% of annual fee; no refunds, no instalments, non-payment revokes the licence.

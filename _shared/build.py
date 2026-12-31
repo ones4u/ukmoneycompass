@@ -526,32 +526,98 @@ def faq_node(url, faqs):
     }
 
 
+CHECKED_DATE_RE = re.compile(r"[Cc]hecked(?:\s+on)?\s*(?:<time[^>]*>)?\s*(\d{4}-\d{2}-\d{2})")
+SOURCE_URL_RE = re.compile(r"https?://[^\s<>\"')\]|]+")
+
+
+def _iso_date(value) -> str:
+    try:
+        return date.fromisoformat(str(value).strip()).isoformat()
+    except Exception:
+        return ""
+
+
+def modified_date(post) -> str:
+    """dateModified: the latest of date_modified/updated, the published date and any
+    'checked YYYY-MM-DD' date written in the body (a guide re-checked later was modified then)."""
+    candidates = [post.get("date_modified", ""), post.get("updated", ""), post.get("date", "")]
+    candidates += CHECKED_DATE_RE.findall(post.get("body", "") or "")
+    valid = [d for d in (_iso_date(c) for c in candidates) if d]
+    return max(valid) if valid else post.get("date", "")
+
+
+def sources_from_body(body: str, origin: str):
+    """External source URLs listed in the post's '## Sources' section (max 10).
+
+    Reads both Markdown links and bare URLs (some posts paste the URL as text).
+    Links back to this site and to the ebook stores are skipped, 'Third-party'
+    entries are used only when there is no first-party source, duplicates are
+    dropped and the list is capped at 10 for schema.org citation.
+    """
+    lines = (body or "").replace("\r\n", "\n").split("\n")
+
+    def norm_host(url: str) -> str:
+        host = re.sub(r"^https?://", "", url).split("/")[0].lower()
+        return host[4:] if host.startswith("www.") else host
+
+    own_host = norm_host(origin)
+    skip_hosts = {own_host, "payhip.com", "gumroad.com"}
+    official, third_party = [], []
+    in_sources = False
+    for raw in lines:
+        line = raw.strip()
+        if re.match(r"^##\s+", line):
+            if in_sources:
+                break
+            in_sources = bool(re.match(r"^##\s+sources?\b", line, re.I))
+            continue
+        if not in_sources or not line:
+            continue
+        target = third_party if re.match(r"^[-*]\s*third[- ]party", line, re.I) else official
+        urls = re.findall(r"\]\((https?://[^)\s]+)\)", line) + SOURCE_URL_RE.findall(line)
+        for url in urls:
+            url = url.rstrip(".,;:!?")
+            if url.endswith(")") and url.count("(") < url.count(")"):
+                url = url[:-1]
+            host = norm_host(url)
+            if not host or host in skip_hosts:
+                continue
+            if url not in target:
+                target.append(url)
+    picked = official or third_party
+    return picked[:10]
+
+
 def post_jsonld(site, origin, post, url, headline, description, image) -> str:
     published = post.get("date", "")
-    modified = post.get("date_modified") or post.get("updated") or published
-    graph = [
-        {
-            "@type": "BlogPosting",
-            "@id": f"{url}#article",
-            "headline": headline,
-            "description": description,
-            "datePublished": published,
-            "dateModified": modified,
-            "inLanguage": "en",
-            "author": {
-                "@type": "Organization",
-                "name": site.get("author", site["name"]),
-                "url": f"{origin}/",
-            },
-            "publisher": organization_node(site, origin),
-            "mainEntityOfPage": {"@type": "WebPage", "@id": url},
-            "image": {"@type": "ImageObject", "url": image, "width": 1200, "height": 630},
-            "url": url,
-            "isPartOf": {"@type": "Blog", "@id": f"{origin}/blog/#blog", "name": f"{site['name']} guides"},
+    modified = modified_date(post)
+    posting = {
+        "@type": "BlogPosting",
+        "@id": f"{url}#article",
+        "headline": headline,
+        "description": description,
+        "datePublished": published,
+        "dateModified": modified,
+        "inLanguage": "en",
+        "author": {
+            "@type": "Organization",
+            "name": site.get("author", site["name"]),
+            "url": f"{origin}/",
         },
+        "publisher": organization_node(site, origin),
+        "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+        "image": {"@type": "ImageObject", "url": image, "width": 1200, "height": 630},
+        "url": url,
+        "isPartOf": {"@type": "Blog", "@id": f"{origin}/blog/#blog", "name": f"{site['name']} guides"},
+    }
+    citations = sources_from_body(post.get("body", ""), origin)
+    if citations:
+        posting["citation"] = citations
+    graph = [
+        posting,
         breadcrumb_node([
             ("Home", f"{origin}/"),
-            ("Guides", f"{origin}/blog/"),
+            ("Blog", f"{origin}/blog/"),
             (headline, url),
         ]),
     ]
@@ -595,7 +661,7 @@ def collection_jsonld(origin, url, name, description) -> str:
                 "inLanguage": "en",
                 "isPartOf": {"@id": f"{origin}/#website"},
             },
-            breadcrumb_node([("Home", f"{origin}/"), ("Guides", url)]),
+            breadcrumb_node([("Home", f"{origin}/"), ("Blog", url)]),
         ],
     })
 
