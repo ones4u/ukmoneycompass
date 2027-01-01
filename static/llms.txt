@@ -17,7 +17,7 @@ UK Money Compass publishes original English guides, each checked against officia
 ## Key hubs
 
 - [Home](https://ukmoneycompass.com/): the 2026/27 quick-reference table (income tax, National Insurance, State Pension, Child Benefit, ISA allowance, National Living Wage, Council Tax), what the site covers and the newest guides.
-- [All guides](https://ukmoneycompass.com/blog/): the complete index of 250 guides, newest first.
+- [All guides](https://ukmoneycompass.com/blog/): the complete index of 252 guides, newest first.
 - [About](https://ukmoneycompass.com/about/): who runs the site, how each guide is checked and the affiliate disclosure.
 
 ## Evergreen core guides
@@ -37,6 +37,8 @@ UK Money Compass publishes original English guides, each checked against officia
 
 ## Key guides
 
+- [Pension Tax Allowance 2027/28: up to £93.28 off the tax a £13,036.40 State Pension creates — full to £13,037, tapered to nothing at £13,319, and automatic](https://ukmoneycompass.com/blog/pension-tax-allowance-2027-28-93-28-full-new-state-pension-13036-40-13037-13319-taper-no-claim/): From 6 April 2027 a tax reduction for people above State Pension age with total income up to the full new State Pension (£250.70 a week, £13,036.40 a year in 2027/28), worth up to £93.28 (GOV.UK rounds to £94), tapered £1 per £3 above £13,036.40 and gone at £13,319; automatic with no claim; counts State Pension, private and occupational pensions, work, self-employment, rent, savings interest and dividends but not ISA income; not transferable, no refund; Scottish taxpayers calculated at 20%; around 290,000 pensioners pay no tax and 500,000 receive a reduction in 2027/28. Checked 2027-01-02.
+- [Scottish income tax 2027/28: the six bands stay 19%–48% with £139 and £591 more at the bottom — and a new landlord tax of 25%–54% on property income](https://ukmoneycompass.com/blog/scottish-income-tax-2027-28-rates-bands-property-income-rates-25-26-27-48-51-54-landlord-tax/): Scottish Budget 3 December 2026: rates on earnings unchanged (19/20/21/42/45/48%); starter band to £16,676 and basic band to £30,117 (3.5%); higher £43,663, advanced £75,001 and top £125,140 thresholds frozen; new property income rates of 25/26/27/48/51/54% from 6 April 2027, six points above the rates on other income, taxed after other income, mortgage interest relief at the UK's 24% property basic rate; £30,000 pays £3,444.94 (£41.06 less than the rest of the UK), £50,000 pays £8,974.75 (£1,488.75 more), £100,000 £30,724.75 (£3,292.75 more); crossover about £34,225; proposals subject to the Scottish Rate Resolution. Checked 2027-01-02.
 - [UK home insurance 2026/27: the average combined policy is £389, the average claim hit a record £10,000, and subsidence is the peril to watch](https://ukmoneycompass.com/blog/uk-home-insurance-2026-27-average-combined-389-subsidence-20000-claims-fca-value-measures/): ABI Property Insurance Premium Tracker: Q3 2026 combined £389 (Q1 £375, Q2 £383), buildings-only £310, contents-only £118, headline average home premium £329; average home and business payout record £10,000, fire £38,000, flood £28,000, subsidence £20,000 for a second quarter, 13,000 new subsidence claims vs 8,000; FCA value measures 2025: 70.9% of combined home claims accepted, £7,024 average payout, buildings-only 62.4% and £9,037; Insurance Premium Tax 12% adds about £42 to a £389 policy; checked 2027-01-01.
 - [UK pet insurance in 2027: 93.5% of lifetime claims are paid, the average payout is £716, and the CMA's new vet rules start to change the bill](https://ukmoneycompass.com/blog/uk-pet-insurance-2027-lifetime-claims-accepted-93-5-percent-average-payout-716-policy-types-cma-vet-reforms/): FCA value measures 2025: lifetime pet cover 93.5% claims accepted, £716 average payout, about £442 premium per policy, 5.01m policies; time-limited 87.8% and £719; maximum benefit 90.9% and £757; ABI 2024: £1.23bn paid, 1.8m claims, £685 average claim, 4.6m owners insured, last average premium £389 (2023); CMA veterinary Order of 22 September 2026: price lists, written estimates over £500, itemised bills, prescription fee caps £21 first and £12.50 additional, Find a Vet; checked 2027-01-01.
 - [UK car insurance 2026/27: the average premium paid was £562, third party is the legal minimum and the uninsured keeper fine is £100](https://ukmoneycompass.com/blog/uk-car-insurance-2026-27-average-premium-abi-third-party-excess-uninsured-fine/): ABI Motor Insurance Premium Tracker: average premium paid £560 Q1, £566 Q2 and £562 Q3 2026 (£11, 2% higher than Q3 2025); average claim £4,900; windscreen £298; third party is the legal minimum; uninsured keeper £100 fixed penalty (£50 within 33 days) and court up to £1,000; driving uninsured £300 and 6 points; checked 2027-01-01.
@@ -98,7 +100,7 @@ UK Money Compass publishes original English guides, each checked against officia
 - Sitemap: https://ukmoneycompass.com/sitemap.xml
 - Contact: contact@ukmoneycompass.com
 - Language: English (en)
-- Guides are published daily; the newest guide is dated 2027-01-01.
+- Guides are published daily; the newest guide is dated 2027-01-02.
 
 ## Citation
 
