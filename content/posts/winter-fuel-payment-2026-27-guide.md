@@ -6,11 +6,17 @@ date: 2026-12-18
 tags: winter fuel payment, energy bills, pensioners, dwp, hmrc
 ---
 
+## Quick Summary (TL;DR)
+
+- **The Winter Fuel Payment for winter 2026 to 2027 is £100 to £300, paid to people born on or before 27 June 1960 who usually live in England, Wales or Northern Ireland.** Most payments went out automatically in November or December 2026, based on who you lived with in the qualifying week of **21 to 27 September 2026**: £200 for a younger eligible person living alone, £300 if born before 28 September 1946, or £100–£200 each for a couple depending on dates of birth.
+- **Anyone not paid automatically has until 31 March 2027 to claim** (post from 21 September 2026, phone on **0800 731 0160** from 19 October 2026). If no letter or payment has arrived by **27 January 2027**, contact the Winter Fuel Payment Centre. The phone line is closed on New Year's Day (1 January 2027) and reopens on Monday 4 January 2027.
+- **If your total income is over £35,000, HMRC takes the payment back through your tax code or Self Assessment** — your partner's income is not counted, and each person is assessed individually. Scotland pays its own **Pension Age Winter Heating Payment** instead. Opting out for 2027/28 opened on 21 December 2026. GOV.UK also warns about scam calls, emails and messages pretending to be a government service — never give out bank details in response. Checked against GOV.UK on 1 January 2027. **Checked 2027-01-01.**
+
 The **Winter Fuel Payment** for winter 2026 to 2027 is **between £100 and £300**, paid to people who were born on or before **27 June 1960** and who usually live in **England, Wales or Northern Ireland**. Most eligible people are paid automatically in **November or December 2026**, and the amount depends on their date of birth and who they lived with during the **qualifying week of 21 to 27 September 2026**.
 
 Two rules do most of the work this year: anyone whose **total income is over £35,000** has the payment taken back by HMRC, and anyone who was not paid automatically has until **31 March 2027** to claim it.
 
-The details here come from GOV.UK's Winter Fuel Payment guidance (overview, eligibility, how much you get, how to claim, when you get paid, the £35,000 rule and opting out) and DWP's Easy Read guide WFP1ER 10/26 and claim form WFP1 2026/27, all checked on **18 December 2026**. For the State Pension figures that usually arrive with it, see our [State Pension guide](/blog/state-pension-2026-27-guide/); for the January price cap, see [the energy price cap from 1 January 2027](/blog/energy-price-cap-january-2027/).
+The details here come from GOV.UK's Winter Fuel Payment guidance (overview, eligibility, how much you get, how to claim, when you get paid, the £35,000 rule and opting out) and DWP's Easy Read guide WFP1ER 10/26 and claim form WFP1 2026/27, all checked on **1 January 2027**. For the State Pension figures that usually arrive with it, see our [State Pension guide](/blog/state-pension-2026-27-guide/); for the January price cap, see [the energy price cap from 1 January 2027](/blog/energy-price-cap-january-2027/).
 
 ## The key facts for winter 2026 to 2027
 
@@ -131,7 +137,7 @@ If you do not get any of these, you need to claim if either:
 ### How to claim
 
 - **By post:** from **21 September 2026**, using the Winter Fuel Payment claim form (WFP1) and sending it to Winter Fuel Payment Centre, Mail Handling Site A, Wolverhampton WV98 1LR.
-- **By phone:** from **19 October 2026**, on **0800 731 0160**. Textphone: contact Relay UK on 18001 then 0800 731 0160. Lines are open Monday to Friday, 8am to 6pm. Over Christmas the centre is closed on 24, 25 and 28 December 2026 and 1 January 2027, and closes at 5pm on 31 December.
+- **By phone:** from **19 October 2026**, on **0800 731 0160**. Textphone: contact Relay UK on 18001 then 0800 731 0160. Lines are open Monday to Friday, 8am to 6pm. Over Christmas the centre is closed on 24, 25 and 28 December 2026 and **1 January 2027**, closes at 5pm on 31 December and reopens on **Monday 4 January 2027** at 8am.
 - **Deadline:** **31 March 2027**.
 
 Before you call, have your **National Insurance number**, the date you married or entered a civil partnership (if appropriate) and your bank or building society details. Payments cannot be made into an NS&I account unless you already get other benefits paid into it. You will also be asked whether, during the qualifying week, you were in hospital getting free in-patient treatment, in a residential care home (or Ilford Park Resettlement Home), or in prison.
@@ -171,16 +177,41 @@ If your expected income is close to the line — for example, because of savings
 4. **No State Pension or benefits?** Claim by phone or using form WFP1 by **31 March 2027**.
 5. **Total income over £35,000?** Expect it to be taken back through your tax code or Self Assessment — and consider opting out for 2027/28 from 21 December 2026.
 6. **Live in Scotland?** Look at the Scottish Government's Pension Age Winter Heating Payment instead.
+7. **Got a call, email or message asking for your bank details?** GOV.UK warns that scammers pretend to be a government service; report anything suspicious and never share bank details in response.
 
-This guide covers the Winter Fuel Payment in England, Wales and Northern Ireland for winter 2026 to 2027 only. It is not a benefit or tax calculation; your circumstances, other income and residence can change the answer, so check GOV.UK or contact the Winter Fuel Payment Centre before acting.
+## Frequently Asked Questions
+
+### How much is the Winter Fuel Payment for winter 2026 to 2027?
+
+The payment is **between £100 and £300**. It went to people born **on or before 27 June 1960** who usually live in **England, Wales or Northern Ireland**, and the amount depended on their date of birth and who they lived with during the qualifying week of **21 to 27 September 2026**. The standard amounts are **£200** for a younger eligible person living alone and **£300** if born before 28 September 1946.
+
+### Who gets £200 or £300?
+
+Living alone: **£200** if born between 28 September 1946 and 27 June 1960, **£300** if born before 28 September 1946. Living with another eligible person: £100 each for a younger couple (£200 a household), £200 + £100 for a household where one was born before 28 September 1946 (£300), £150 each for two people both born before that date (£300). Joint claims of Pension Credit, Universal Credit or income-related ESA get one payment of £200 or £300.
+
+### What is the deadline to claim, and when is the phone line open?
+
+The deadline for winter 2026 to 2027 is **31 March 2027**. You can claim by post (form WFP1, from 21 September 2026) or by phone on **0800 731 0160** (from 19 October 2026), Monday to Friday 8am to 6pm. The line is closed on 1 January 2027 and reopens on Monday 4 January 2027.
+
+### Do I lose the payment if my income is over £35,000?
+
+If your **total income is over £35,000**, HMRC takes the payment back through your tax code or Self Assessment — it is a clawback of the payment, not a tax on it. **Your partner's income does not count**: each person is assessed on their own income, before deductions. The recovery usually happens through the tax code in the following tax year.
+
+### What should I do if my payment has not arrived?
+
+Most eligible people were paid in **November or December 2026**, with a letter in October or November saying how much you would get. If you have had no letter or the money is not in your account by **27 January 2027**, contact the Winter Fuel Payment Centre on 0800 731 0160.
+
+### What do people in Scotland get instead?
+
+You cannot get Winter Fuel Payment in Scotland. The Scottish Government pays its own **Pension Age Winter Heating Payment** instead — check mygov.scot for eligibility and payment dates.
 
 ## Sources
 
-- GOV.UK, [Winter Fuel Payment: Overview](https://www.gov.uk/winter-fuel-payment) — between £100 and £300, born on or before 27 June 1960, mostly paid automatically in November or December 2026, letters in October or November, £35,000 income rule and partner's income not counted, Scotland cannot get it and may get Pension Age Winter Heating Payment instead, checked 18 December 2026.
-- GOV.UK, [Winter Fuel Payment: Eligibility](https://www.gov.uk/winter-fuel-payment/eligibility) — born on or before 27 June 1960 and usually living in England, Wales or Northern Ireland, exclusions (living abroad, visiting during qualifying week, hospital free treatment for the whole week and the year before, no public funds leave, prison), care-home rule and the 29 June 2026 date, checked 18 December 2026.
-- GOV.UK, [Winter Fuel Payment: How much you'll get](https://www.gov.uk/winter-fuel-payment/how-much-youll-get) — qualifying week 21–27 September 2026, amounts for living alone (£200 / £300), living with another eligible person (£100 / £100 / £200 / £150), joint claims of Pension Credit, Universal Credit or income-related ESA (£200 / £300), non-joint benefit claims (£200 / £300), care home (£100 / £150), checked 18 December 2026.
-- GOV.UK, [Winter Fuel Payment: Check if you need to claim](https://www.gov.uk/winter-fuel-payment/how-to-claim) — automatic payment for recipients of State Pension, Pension Credit, Universal Credit, Attendance Allowance, PIP, Carer's Allowance, DLA, income-related ESA, War Pensions Scheme awards, Industrial Injuries Disablement Benefit, Incapacity Benefit and Industrial Death Benefit; when to claim (never had it, or deferred State Pension); post from 21 September 2026, phone from 19 October 2026; 31 March 2027 deadline; 0800 731 0160 and opening times including Christmas 2026; what to have before calling; mandatory reconsideration, checked 18 December 2026.
-- GOV.UK, [Winter Fuel Payment: When you'll get paid](https://www.gov.uk/winter-fuel-payment/when-youll-get-paid) — payments in November or December, letter states amount and bank account, contact the Winter Fuel Payment Centre if nothing by 27 January 2027, checked 18 December 2026.
-- GOV.UK, [Winter Fuel Payment: If your income is over £35,000](https://www.gov.uk/winter-fuel-payment/if-your-income-is-over-35000) — HMRC takes the payment back, partner's income not counted, income before deductions, tax code collection and the January 2027 change, £30–£33 a month example for £200 in both years, Self Assessment "Winter Fuel Payment charge", Making Tax Digital and estates, checked 18 December 2026.
-- GOV.UK, [Winter Fuel Payment: Opt out of the Winter Fuel Payment](https://www.gov.uk/winter-fuel-payment/opt-out-of-winter-fuel-payment) — 2026/27 opt-out closed, 2027/28 opt-out opens 21 December 2026, opt back in before 31 March 2027, contact details and opening times, checked 18 December 2026.
-- DWP, [An Introduction to Winter Fuel Payment (Easy Read), WFP1ER 10/26](https://assets.publishing.service.gov.uk/media/6ae86d4e01fb27f6e79984bf/intro-to-winter-fuel-easy-read.pdf) — qualifying week starts Monday 21 September 2026, £200 or £300 per household with the higher amount for the 80+ band, payments from mid-November 2026, £35,000 recovery looked at individually, checked 18 December 2026.
+- GOV.UK, [Winter Fuel Payment: Overview](https://www.gov.uk/winter-fuel-payment) — between £100 and £300, born on or before 27 June 1960, mostly paid automatically in November or December 2026, letters in October or November, £35,000 income rule and partner's income not counted, Scotland cannot get it and may get Pension Age Winter Heating Payment instead, scam warning about calls, emails or messages pretending to be a government service, checked 1 January 2027.
+- GOV.UK, [Winter Fuel Payment: Eligibility](https://www.gov.uk/winter-fuel-payment/eligibility) — born on or before 27 June 1960 and usually living in England, Wales or Northern Ireland, exclusions (living abroad, visiting during qualifying week, hospital free treatment for the whole week and the year before, no public funds leave, prison), care-home rule and the 29 June 2026 date, checked 1 January 2027.
+- GOV.UK, [Winter Fuel Payment: How much you'll get](https://www.gov.uk/winter-fuel-payment/how-much-youll-get) — qualifying week 21–27 September 2026, amounts for living alone (£200 / £300), living with another eligible person (£100 / £100 / £200 / £150), joint claims of Pension Credit, Universal Credit or income-related ESA (£200 / £300), non-joint benefit claims (£200 / £300), care home (£100 / £150), checked 1 January 2027.
+- GOV.UK, [Winter Fuel Payment: Check if you need to claim](https://www.gov.uk/winter-fuel-payment/how-to-claim) — automatic payment for recipients of State Pension, Pension Credit, Universal Credit, Attendance Allowance, PIP, Carer's Allowance, DLA, income-related ESA, War Pensions Scheme awards, Industrial Injuries Disablement Benefit, Incapacity Benefit and Industrial Death Benefit; when to claim (never had it, or deferred State Pension); post from 21 September 2026, phone from 19 October 2026; 31 March 2027 deadline; 0800 731 0160 and opening times including Christmas 2026; what to have before calling; mandatory reconsideration, checked 1 January 2027.
+- GOV.UK, [Winter Fuel Payment: When you'll get paid](https://www.gov.uk/winter-fuel-payment/when-youll-get-paid) — payments in November or December, letter states amount and bank account, contact the Winter Fuel Payment Centre if nothing by 27 January 2027, checked 1 January 2027.
+- GOV.UK, [Winter Fuel Payment: If your income is over £35,000](https://www.gov.uk/winter-fuel-payment/if-your-income-is-over-35000) — HMRC takes the payment back, partner's income not counted, income before deductions, tax code collection and the January 2027 change, £30–£33 a month example for £200 in both years, Self Assessment "Winter Fuel Payment charge", Making Tax Digital and estates, checked 1 January 2027.
+- GOV.UK, [Winter Fuel Payment: Opt out of the Winter Fuel Payment](https://www.gov.uk/winter-fuel-payment/opt-out-of-winter-fuel-payment) — 2026/27 opt-out closed, 2027/28 opt-out opens 21 December 2026, opt back in before 31 March 2027, contact details and opening times, checked 1 January 2027.
+- DWP, [An Introduction to Winter Fuel Payment (Easy Read), WFP1ER 10/26](https://assets.publishing.service.gov.uk/media/6ae86d4e01fb27f6e79984bf/intro-to-winter-fuel-easy-read.pdf) — qualifying week starts Monday 21 September 2026, £200 or £300 per household with the higher amount for the 80+ band, payments from mid-November 2026, £35,000 recovery looked at individually, checked 1 January 2027.
