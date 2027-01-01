@@ -27,7 +27,7 @@ There is no official monthly "average quote" for pet insurance. What exists is t
 | **Maximum benefit** | 0.33 million | £156 million | **about £473 a year** |
 | Accident only | not published in the market table (fewer than five firms) | — | — |
 
-Read that table as **market averages per policy, not quotes**: a healthy 3-year-old crossbreed and a 12-year-old pedigree are both inside the average. It does show the shape of the market: lifetime cover is roughly nine policies in ten by volume and carries the highest premiums per policy, while time-limited cover is cheaper because the insurer's liability stops at a time limit.
+Read that table as **market averages per policy, not quotes**: a healthy 3-year-old crossbreed and a 12-year-old pedigree are both inside the average. It does show the shape of the market: lifetime cover accounts for about eight of every ten policies in the FCA's data (5.01 million of 6.23 million across the three types) and carries the highest premiums per policy, while time-limited cover is cheaper because the insurer's liability stops at a time limit.
 
 The ABI's pet insurance tracker reported an average premium **per pet of £389 in 2023**, up 4% on £372 in 2022 (the average policy price per pet, inclusive of Insurance Premium Tax). Its 2024 release reported claims, not premiums. The ABI also says the average claim in 2023 was **£668**, "nearly 50% higher than the cost of the average policy" — the ratio that explains why pet insurance exists at all.
 
