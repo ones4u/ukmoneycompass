@@ -1,6 +1,8 @@
 ---
 title: "Capital Gains Tax in 2026/27: 18% and 24% on every asset, a £3,000 allowance — and the 60-day deadline that catches property sellers"
 description: From 6 April 2026 there is one CGT rate pair for almost everything: 18% inside the basic rate band, 24% above it. What the £3,000 allowance is worth, four worked calculations, the 18% that now applies to business sales, and the 60-day property return most people miss.
+seo_title: "Capital Gains Tax 2026/27: 18% and 24%, £3,000 allowance"
+seo_desc: "CGT 2026/27: 18% and 24% with a £3,000 allowance and the 60-day property return. From 6 April 2027 BADR's lifetime limit falls to £500,000."
 slug: capital-gains-tax-2026-27-guide
 date: 2026-12-18
 tags: capital gains tax, hmrc, tax, investing, property
@@ -10,7 +12,13 @@ Capital Gains Tax has been simplified over three years until it now looks almost
 
 What has not gone is the arithmetic that decides your bill, and there are three things that trip people up: the allowance is only **£3,000**, the basic rate band is shared with your income, and a UK residential property sale has to be reported and paid **within 60 days** rather than on the following January's tax return.
 
-Figures here are from HMRC's published rates and allowances pages and the GOV.UK Capital Gains Tax guidance, checked on **18 December 2026**.
+Figures here are from HMRC's published rates and allowances pages and the GOV.UK Capital Gains Tax guidance, checked on **18 December 2026** and re-checked on **2 January 2027**. **Checked 2027-01-02.**
+
+## Quick Summary (TL;DR)
+
+- **Since 6 April 2026 an individual pays Capital Gains Tax at 18% on gains that fit inside the basic rate band and 24% on everything above it — the same pair for shares, a second home, crypto and business assets.** The annual exempt amount is **£3,000** (£1,500 for most trustees), and the basic rate band used for gains is the same £37,700 band that your other income uses.
+- **A UK residential property sale must be reported and paid within 60 days of completion, even if you made a loss or owe nothing.** Other gains go through Self Assessment by the following 31 January (or the 31 December real-time service where eligible). Late filing brings interest and penalties on top.
+- **From 6 April 2027 the CGT rates and the £3,000 allowance stay the same, but two business reliefs change: Business Asset Disposal Relief's lifetime limit halves from £1 million to £500,000, and the new founders' relief charges 10% up to a £10 million lifetime limit.** Budget 2026's rates annex also confirms the 2027/28 rates of 18% and 24% and the £3,000 annual exempt amount. **Checked 2027-01-02.**
 
 ## The rates for 2026/27
 
@@ -117,7 +125,7 @@ A £500,000 gain on a qualifying business sold in 2026/27:
 
 The difference between selling this year and last year is **£19,880**. The relief is still worth having — 18% against 24% saves £29,820 on the same gain — but it is no longer the near-halving it was in 2024.
 
-Looking forward, the 2026 Budget's rates annex sets out a **founders' relief** rate of 10% for disposals from **6 April 2027**. Its eligibility rules and limits are separate from BADR, so the two should not be treated as interchangeable.
+Looking forward, the 2026 Budget's rates annex sets out a **founders' relief** rate of 10% for disposals from **6 April 2027**, with a **£10 million lifetime limit**, and cuts the BADR lifetime limit from **£1 million to £500,000** from 6 April 2027. Any BADR or Investors' Relief claimed from 6 April 2027 reduces the founders' relief limit available. Its eligibility rules and limits are separate from BADR, so the two should not be treated as interchangeable. The 2027/28 rate pair (18% and 24%) and the £3,000 annual exempt amount are unchanged from 2026/27.
 
 ## What is not taxed at all
 
@@ -131,18 +139,46 @@ Looking forward, the 2026 Budget's rates annex sets out a **founders' relief** r
 
 Cryptoassets are not on that list: they are chargeable assets, and swapping one coin for another counts as a disposal.
 
+Gains are only one part of what a sale costs in tax: the income tax band a gain falls into is set by your other income (see [UK income tax in 2026/27](/blog/uk-income-tax-2026-27/) and, for earnings, savings and rent from April 2027, [income tax 2027/28](/blog/uk-income-tax-2027-28-rates-bands-savings-property-income-24-44-49-frozen-thresholds-trading-allowance-3000/)). Gains inside an ISA never reach CGT ([ISA allowance](/blog/uk-isa-allowance-2026-27-guide/)), crypto disposals follow these same rates ([crypto tax guide](/blog/crypto-tax-uk-2026-27-capital-gains-18-24-3000-allowance-staking-airdrop-carf/)), a rented-out second home also brings a property sale into the 60-day rule ([landlord tax](/blog/landlord-tax-2026-27-rental-income-property-allowance-section-24-mortgage-interest/)), and the return is filed with Self Assessment ([Self Assessment deadline](/blog/self-assessment-tax-return-deadline-2027/)).
+
 ## What this guide does not do
 
 It does not compute your bill. Losses carried forward, reliefs, part-disposals, the rules for shares bought and sold within 30 days, and Business Asset Disposal Relief eligibility all move the number, and HMRC's own calculator and a tax adviser are the right tools for those. It also does not cover Scottish Income Tax, which changes the basic rate band used in the 18% calculation for Scottish taxpayers.
 
 One structural point worth keeping: the reform of 2024–2026 has made CGT a two-rate tax with a small allowance, which means the planning that pays is no longer choosing which asset to sell, but **when** in the tax year to sell it and **how much** of the basic rate band is still free.
 
+## Frequently Asked Questions
+
+### What are the Capital Gains Tax rates in 2026/27?
+
+For individuals, **18%** on gains within the basic rate band and **24%** on gains above it — for shares, property, crypto and business assets alike since 6 April 2026. Trustees and personal representatives pay 24%. Business Asset Disposal Relief and Investors' Relief are charged at 18%. The same rates and the £3,000 annual exempt amount are unchanged for 2027/28.
+
+### How much is the CGT allowance in 2026/27?
+
+**£3,000** for individuals and personal representatives, and £1,500 for most trustees. At 18% the allowance saves at most **£540**; at 24% at most **£720**. The personal allowance, basic rate band and dividend allowance are separate allowances with their own rules.
+
+### Do I need to report a property sale within 60 days?
+
+Yes, for a UK residential property completed on or after 27 October 2021 — report and pay within **60 days of completion**, even if you made a loss or no tax is due. The old 30-day rule applied to completions from 6 April 2020 to 26 October 2021. Non-residents must report all UK property and land sales, residential or not.
+
+### What changes for Capital Gains Tax from 6 April 2027?
+
+The rates stay **18% and 24%** and the annual exempt amount stays **£3,000**. What changes is in business reliefs: the Business Asset Disposal Relief lifetime limit falls from £1 million to **£500,000**, and **founders' relief** begins at 10% with a £10 million lifetime limit. Founders' relief and BADR are separate reliefs and not interchangeable.
+
+### Is tax on shares, funds or crypto different?
+
+No. Since 6 April 2026 one rate pair (18% and 24%) covers listed shares, funds, crypto, property and business assets. Crypto is a chargeable asset, and swapping one coin for another counts as a disposal. Report gains and losses through Self Assessment by 31 January after the tax year.
+
+### What is not subject to Capital Gains Tax?
+
+ISAs and PEPs, UK gilts and Premium Bonds, betting and lottery winnings, your car, personal possessions under **£6,000** each, and in most cases your main home. Gifts to a spouse or civil partner, and to charity, are also outside CGT. Assets held at death are generally not charged to CGT but to Inheritance Tax instead.
+
 ## Sources
 
-- GOV.UK, [Capital Gains Tax rates and allowances](https://www.gov.uk/guidance/capital-gains-tax-rates-and-allowances) — annual exempt amount £3,000 individuals / £1,500 other trustees for 2026/27, rates 18% and 24% for individuals, 24% trustees and personal representatives, 18% for BADR and Investors' Relief from 6 April 2026, 14% in 2025/26, 32% carried interest rate in 2025/26, last updated 13 April 2026, checked 18 December 2026.
-- GOV.UK, [Capital Gains Tax: Capital Gains Tax rates](https://www.gov.uk/capital-gains-tax/rates) — 18% within the basic rate band and 24% above it for gains from 6 April 2026, the £37,700 basic rate band for 2026/27, both worked examples reproduced above (£1,728 and £10,842), carried interest moving to Income Tax and National Insurance from 6 April 2026, checked 18 December 2026.
-- GOV.UK, [Capital Gains Tax: Reporting and paying Capital Gains Tax](https://www.gov.uk/capital-gains-tax/reporting-and-paying-capital-gains-tax) — 60-day reporting and payment for UK residential property completions from 27 October 2021, 30 days for 6 April 2020 to 26 October 2021, non-residents reporting all UK property and land sales, checked 18 December 2026.
-- GOV.UK, [Capital Gains Tax: What you pay it on](https://www.gov.uk/capital-gains-tax/what-you-pay-it-on) — chargeable assets including personal possessions of £6,000 or more, property, shares and cryptoassets; exemptions for ISAs, gilts, Premium Bonds, betting winnings and cars; gifts to spouses and charities, checked 18 December 2026.
-- GOV.UK, [Business Asset Disposal Relief](https://www.gov.uk/business-asset-disposal-relief/print) — 18% from 6 April 2026, 14% from 6 April 2025, 10% up to 5 April 2025, two-year ownership and 5% share and voting conditions, £1 million lifetime limit, checked 18 December 2026.
-- GOV.UK, [Income Tax rates and Personal Allowances](https://www.gov.uk/income-tax-rates) — personal allowance £12,570, basic rate band £12,571 to £50,270, checked 18 December 2026.
-- HM Treasury, [Budget 2026: Annex A — rates and allowances](https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances) — CGT rates and annual exempt amount for 2026/27 and 2027/28, founders' relief at 10% from 6 April 2027, updated 5 November 2026, checked 18 December 2026.
+- GOV.UK, [Capital Gains Tax rates and allowances](https://www.gov.uk/guidance/capital-gains-tax-rates-and-allowances) — annual exempt amount £3,000 individuals / £1,500 other trustees for 2026/27, rates 18% and 24% for individuals, 24% trustees and personal representatives, 18% for BADR and Investors' Relief from 6 April 2026, 14% in 2025/26, 32% carried interest rate in 2025/26, last updated 13 April 2026, checked 2 January 2027.
+- GOV.UK, [Capital Gains Tax: Capital Gains Tax rates](https://www.gov.uk/capital-gains-tax/rates) — 18% within the basic rate band and 24% above it for gains from 6 April 2026, the £37,700 basic rate band for 2026/27, both worked examples reproduced above (£1,728 and £10,842), carried interest moving to Income Tax and National Insurance from 6 April 2026, checked 2 January 2027.
+- GOV.UK, [Capital Gains Tax: Reporting and paying Capital Gains Tax](https://www.gov.uk/capital-gains-tax/reporting-and-paying-capital-gains-tax) — 60-day reporting and payment for UK residential property completions from 27 October 2021, 30 days for 6 April 2020 to 26 October 2021, non-residents reporting all UK property and land sales, checked 2 January 2027.
+- GOV.UK, [Capital Gains Tax: What you pay it on](https://www.gov.uk/capital-gains-tax/what-you-pay-it-on) — chargeable assets including personal possessions of £6,000 or more, property, shares and cryptoassets; exemptions for ISAs, gilts, Premium Bonds, betting winnings and cars; gifts to spouses and charities, checked 2 January 2027.
+- GOV.UK, [Business Asset Disposal Relief](https://www.gov.uk/business-asset-disposal-relief/print) — 18% from 6 April 2026, 14% from 6 April 2025, 10% up to 5 April 2025, two-year ownership and 5% share and voting conditions, £1 million lifetime limit, checked 2 January 2027.
+- GOV.UK, [Income Tax rates and Personal Allowances](https://www.gov.uk/income-tax-rates) — personal allowance £12,570, basic rate band £12,571 to £50,270, checked 2 January 2027.
+- HM Treasury, [Budget 2026: Annex A — rates and allowances](https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances) — CGT rates 18% and 24% and annual exempt amount £3,000 for 2026/27 and 2027/28 (unchanged), BADR lifetime limit £1 million in 2026/27 falling to £500,000 in 2027/28, founders' relief at 10% with a £10 million lifetime limit from 6 April 2027 Any BADR or Investors' Relief from 6 April 2027 reduces the founders' relief limit, updated 5 November 2026, checked 2 January 2027.
